@@ -2057,18 +2057,652 @@ footer {
 
 <!-- END STEP 7 -->
 
+<!-- ========================================= -->
+<!-- STEP 8: REFLECTION & FUTURE VISION         -->
+<!-- PROFESSIONAL WEBSITE FOOTER               -->
+<!-- ========================================= -->
+
+<style>
+  /* SECTION V — REFLECTION & FUTURE VISION */
+
+  .vision {
+    background: #F1ECE1;
+    border-top: 1px solid #D8CCB6;
+    padding: 100px 26px;
+    color: #192C35;
+  }
+
+  .vision-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .vision-heading {
+    max-width: 800px;
+    margin: 0 auto 65px;
+    text-align: center;
+  }
+
+  .vision-label {
+    color: #84662F;
+    font: 700 .76rem/1.5 Arial, sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+  }
+
+  .vision-heading h2 {
+    margin: 16px 0 20px;
+    color: #192C35;
+    font: normal clamp(2.2rem, 4.5vw, 3.3rem)/1.2 Georgia, serif;
+  }
+
+  .vision-heading p:last-child {
+    margin: 0 auto;
+    color: #53666A;
+    font: 1rem/1.85 Arial, sans-serif;
+  }
+
+  /* PERSONAL REFLECTION */
+
+  .vision-reflection {
+    display: grid;
+    grid-template-columns: minmax(220px, .75fr) minmax(0, 1.5fr);
+    gap: 60px;
+    padding: 0 0 65px;
+    border-bottom: 1px solid #CCBFA5;
+  }
+
+  .vision-side-label {
+    display: block;
+    margin-bottom: 15px;
+    color: #8A6B38;
+    font: 700 .75rem Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .13em;
+  }
+
+  .vision-reflection h3,
+  .vision-future h3 {
+    margin: 0 0 18px;
+    color: #192C35;
+    font: normal clamp(1.7rem, 3vw, 2.3rem)/1.3 Georgia, serif;
+  }
+
+  .vision-reflection-text p {
+    margin: 0 0 19px;
+    color: #45585C;
+    font: .98rem/1.9 Arial, sans-serif;
+  }
+
+  .vision-reflection-text p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* FEATURED LESSON */
+
+  .vision-lesson {
+    margin: 62px auto;
+    max-width: 900px;
+    padding: 28px 45px;
+    border-left: 3px solid #B99859;
+    border-right: 3px solid #B99859;
+    text-align: center;
+  }
+
+  .vision-lesson blockquote {
+    margin: 0;
+    color: #315760;
+    font: italic clamp(1.3rem, 2.8vw, 1.9rem)/1.6 Georgia, serif;
+  }
+
+  /* FUTURE ROADMAP */
+
+  .vision-future {
+    padding-top: 55px;
+    border-top: 1px solid #CCBFA5;
+  }
+
+  .vision-future > p {
+    max-width: 780px;
+    margin: 0 0 35px;
+    color: #53666A;
+    font: .98rem/1.85 Arial, sans-serif;
+  }
+
+  .vision-roadmap {
+    border-top: 1px solid #C8B99D;
+  }
+
+  .vision-roadmap-item {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 35px;
+    padding: 25px 0;
+    border-bottom: 1px solid #C8B99D;
+  }
+
+  .vision-roadmap-item h4 {
+    margin: 0;
+    color: #315760;
+    font: normal 1.2rem/1.45 Georgia, serif;
+  }
+
+  .vision-roadmap-item p {
+    margin: 0;
+    color: #45585C;
+    font: .95rem/1.8 Arial, sans-serif;
+  }
+
+  /* PROJECT ORIGINS */
+
+  .vision-origins {
+    margin-top: 65px;
+    padding: 27px 32px;
+    background: #E7E0D2;
+    border-left: 3px solid #B99859;
+  }
+
+  .vision-origins h3 {
+    margin: 0 0 10px;
+    color: #192C35;
+    font: normal 1.25rem Georgia, serif;
+  }
+
+  .vision-origins p {
+    margin: 0;
+    color: #53666A;
+    font: .92rem/1.8 Arial, sans-serif;
+  }
+
+  /* FINAL CTA */
+
+  .vision-cta {
+    margin-top: 70px;
+    padding: 60px 30px;
+    text-align: center;
+    background:
+      radial-gradient(
+        circle at top right,
+        rgba(185, 152, 89, .18),
+        transparent 50%
+      ),
+      #192C35;
+    border-top: 3px solid #B99859;
+  }
+
+  .vision-cta h3 {
+    margin: 0 0 15px;
+    color: #F7F3E9;
+    font: normal clamp(1.8rem, 3.5vw, 2.7rem)/1.3 Georgia, serif;
+  }
+
+  .vision-cta p {
+    max-width: 600px;
+    margin: 0 auto 28px;
+    color: #D7DFDC;
+    font: .98rem/1.8 Arial, sans-serif;
+  }
+
+  .vision-launch {
+    display: inline-block;
+    padding: 15px 26px;
+    background: #B99859;
+    color: #192C35;
+    border-radius: 5px;
+    text-decoration: none;
+    font: 700 .94rem Arial, sans-serif;
+  }
+
+  .vision-launch:hover,
+  .vision-launch:focus-visible {
+    background: #DEC38A;
+  }
+
+  /* PROFESSIONAL FOOTER */
+
+  .site-footer {
+    background: #15262E;
+    color: #D5DED9;
+    border-top: 1px solid #9A7B45;
+    padding: 48px 26px 28px;
+    font-family: Arial, sans-serif;
+    text-align: left;
+  }
+
+  .site-footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .site-footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 35px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid rgba(213, 222, 217, .18);
+  }
+
+  .site-footer-brand {
+    margin: 0 0 8px;
+    color: #F7F3E9;
+    font: normal 1.55rem Georgia, serif;
+  }
+
+  .site-footer-brand span {
+    color: #B99859;
+  }
+
+  .site-footer-tagline {
+    margin: 0 0 10px;
+    color: #D6C19A;
+    font: italic 1rem Georgia, serif;
+  }
+
+  .site-footer-description {
+    max-width: 410px;
+    margin: 0;
+    color: #AFC0BF;
+    font: .86rem/1.75 Arial, sans-serif;
+  }
+
+  .site-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    padding-top: 10px;
+  }
+
+  .site-footer-links a {
+    color: #E9E4D7;
+    text-decoration: none;
+    font: .86rem Arial, sans-serif;
+  }
+
+  .site-footer-links a:hover,
+  .site-footer-links a:focus-visible {
+    color: #D4B578;
+    text-decoration: underline;
+  }
+
+  .site-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 23px;
+    color: #A9BAB8;
+    font: .8rem/1.7 Arial, sans-serif;
+  }
+
+  .site-footer-bottom p {
+    margin: 0;
+  }
+
+  .site-footer-bottom a {
+    color: #D6C19A;
+    text-decoration: none;
+  }
+
+  /* MOBILE */
+
+  @media (max-width: 750px) {
+    .vision {
+      padding: 65px 20px;
+    }
+
+    .vision-reflection {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+
+    .vision-roadmap-item {
+      grid-template-columns: 1fr;
+      gap: 9px;
+    }
+
+    .vision-lesson {
+      padding: 23px 15px;
+    }
+
+    .vision-cta {
+      padding: 45px 22px;
+    }
+
+    .site-footer-main,
+    .site-footer-bottom {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
+
+<section class="vision" id="vision">
+
+  <div class="vision-inner">
+
+    <!-- SECTION INTRODUCTION -->
+
+    <div class="vision-heading">
+
+      <p class="vision-label">
+        V · Reflection &amp; Future Vision
+      </p>
+
+      <h2>Beyond the Prototype</h2>
+
+      <p>
+        Building OmniScholarium taught me that
+        meaningful technology requires more than
+        functional code. It requires thoughtful
+        design, real testing, accountability,
+        and a willingness to improve.
+      </p>
+
+    </div>
+
+    <!-- PERSONAL DEVELOPMENT REFLECTION -->
+
+    <div class="vision-reflection">
+
+      <div>
+
+        <span class="vision-side-label">
+          Lessons from Development
+        </span>
+
+        <h3>
+          What Building
+          OmniScholarium
+          Taught Me
+        </h3>
+
+      </div>
+
+      <div class="vision-reflection-text">
+
+        <p>
+          When I began this project, I wanted
+          to create something that could help
+          students manage the many responsibilities
+          that come with academic life. That vision
+          grew into a working application combining
+          course materials, AI-assisted explanations,
+          practice tools, planning, and progress tracking.
+        </p>
+
+        <p>
+          One of my biggest lessons was learning
+          that AI-generated code is not the same
+          as a finished solution. During development,
+          I encountered Python errors, authentication
+          challenges, and problems with AI service
+          responses. Resolving them required
+          investigation, testing, and repeated
+          adjustments.
+        </p>
+
+        <p>
+          Peer testing changed how I evaluated
+          the project. I could see that an accurate
+          calculation or useful AI explanation
+          was only part of the experience.
+          Students also needed clear instructions,
+          understandable reminders, and confidence
+          that their learning materials were
+          available when expected.
+        </p>
+
+        <p>
+          The process helped me grow more
+          comfortable with iterative development:
+          identifying a problem, building an
+          initial solution, testing it with
+          others, and using the results to
+          guide the next improvement.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- CENTRAL TAKEAWAY -->
+
+    <div class="vision-lesson">
+
+      <blockquote>
+        AI Made the Technology Possible.
+        Human Judgment Made It Useful.
+      </blockquote>
+
+    </div>
+
+    <!-- FUTURE VISION -->
+
+    <div class="vision-future">
+
+      <span class="vision-side-label">
+        The Road Ahead
+      </span>
+
+      <h3>Where OmniScholarium Could Go Next</h3>
+
+      <p>
+        The current prototype demonstrates the
+        core academic workspace. My future
+        priorities focus on making its existing
+        features more dependable before adding
+        new automation. The ideas below are
+        development goals, not completed features.
+      </p>
+
+      <div class="vision-roadmap">
+
+        <div class="vision-roadmap-item">
+
+          <h4>More Reliable Organization</h4>
+
+          <p>
+            Improve upload confirmations,
+            Library visibility, and document
+            management so students can clearly
+            understand where their materials
+            are stored and how to access them.
+          </p>
+
+        </div>
+
+        <div class="vision-roadmap-item">
+
+          <h4>Clearer AI Transparency</h4>
+
+          <p>
+            Refine source references and the
+            presentation of supporting excerpts,
+            making it easier to compare
+            AI-generated explanations with
+            original course materials.
+          </p>
+
+        </div>
+
+        <div class="vision-roadmap-item">
+
+          <h4>Smarter Study Planning</h4>
+
+          <p>
+            Improve reminder wording,
+            date confirmation, and scheduling
+            controls. Explore future calendar
+            synchronization and notifications,
+            with students retaining approval
+            over important actions.
+          </p>
+
+        </div>
+
+        <div class="vision-roadmap-item">
+
+          <h4>A More Accessible Experience</h4>
+
+          <p>
+            Continue refining instructions,
+            navigation, responsive layouts,
+            and overall usability through
+            additional student feedback.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- EDUCATIONAL ORIGINS -->
+
+    <div class="vision-origins">
+
+      <h3>Project Origins</h3>
+
+      <p>
+        OmniScholarium began as a final project
+        for the AI For Everyone course. The
+        experience strengthened my understanding
+        of responsible AI use, human-in-the-loop
+        workflows, iterative development,
+        and the importance of evaluating
+        AI outputs rather than accepting
+        them without review. It also gave
+        me an opportunity to turn those
+        lessons into a working software prototype
+        that I can continue developing beyond
+        the course.
+      </p>
+
+    </div>
+
+    <!-- FINAL INVITATION -->
+
+    <div class="vision-cta">
+
+      <h3>Experience OmniScholarium</h3>
+
+      <p>
+        Explore a student-built academic
+        companion designed to bring
+        learning, organization, and
+        AI assistance together.
+      </p>
+
+      <a
+        class="vision-launch"
+        href="https://omnischolarium.streamlit.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Launch the Application ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- END STEP 8 -->
+
 </main>
 
-<!-- FOOTER -->
+<!-- ========================================= -->
+<!-- PROFESSIONAL SITE FOOTER                  -->
+<!-- ========================================= -->
 
-<footer>
-  <p>
-    OmniScholarium · AI For Everyone · Final Project
-  </p>
-  <p>
-    Designed through human creativity and AI collaboration.
-  </p>
+<footer class="site-footer">
+
+  <div class="site-footer-inner">
+
+    <div class="site-footer-main">
+
+      <div>
+
+        <h2 class="site-footer-brand">
+          <span aria-hidden="true">✦</span>
+          OmniScholarium
+        </h2>
+
+        <p class="site-footer-tagline">
+          Where Knowledge Meets Possibility
+        </p>
+
+        <p class="site-footer-description">
+          A student-built academic technology
+          prototype exploring the intersection
+          of AI, learning, and human-centered design.
+        </p>
+
+      </div>
+
+      <nav
+        class="site-footer-links"
+        aria-label="Footer navigation"
+      >
+
+        <a href="#about">
+          About
+        </a>
+
+        <a href="#features">
+          Features
+        </a>
+
+        <a href="#testing">
+          Testing
+        </a>
+
+        <a href="#workflow">
+          Development
+        </a>
+
+        <a href="#vision">
+          Vision
+        </a>
+
+        <a
+          href="https://omnischolarium.streamlit.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Launch App ↗
+        </a>
+
+      </nav>
+
+    </div>
+
+    <div class="site-footer-bottom">
+
+      <p>
+        © 2026 OmniScholarium.
+        Built through human creativity
+        and AI collaboration.
+      </p>
+
+      <p>
+        <a
+          href="https://github.com/avengrey/OmniScholarium-Showcase"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Showcase Repository ↗
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+
 </footer>
 
 </body>
 </html>
+
