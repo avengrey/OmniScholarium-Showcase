@@ -882,6 +882,409 @@ footer {
 
 </section>
 
+<!-- ======================================= -->
+<!-- STEP 6: PEER TESTING & RESULTS          -->
+<!-- ======================================= -->
+
+<style>
+  .testing {
+    background: #EAE5D9;
+    border-top: 1px solid #D4C6AA;
+    padding: 95px 26px;
+  }
+
+  .testing-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .testing-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 58px;
+  }
+
+  .testing-heading h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.25;
+    color: #192C35;
+    margin: 16px 0 20px;
+  }
+
+  .testing-intro {
+    font: 1rem/1.9 Arial, sans-serif;
+    color: #53656A;
+  }
+
+  /* Verification strip */
+
+  .testing-proof {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid #BCA779;
+    border-bottom: 1px solid #BCA779;
+    margin-bottom: 64px;
+  }
+
+  .testing-proof-item {
+    text-align: center;
+    padding: 29px 18px;
+  }
+
+  .testing-proof-item + .testing-proof-item {
+    border-left: 1px solid #D2C5AC;
+  }
+
+  .testing-proof-value {
+    display: block;
+    font: normal clamp(2rem, 4vw, 2.9rem) Georgia, serif;
+    color: #315760;
+    line-height: 1.2;
+    margin-bottom: 9px;
+  }
+
+  .testing-proof-label {
+    color: #657076;
+    font: 700 .76rem/1.5 Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+  }
+
+  /* Findings — editorial rows, not cards */
+
+  .testing-subheading {
+    margin: 0 0 26px;
+    font-size: 1.75rem;
+    color: #192C35;
+  }
+
+  .testing-findings {
+    border-top: 1px solid #C8B99D;
+  }
+
+  .testing-finding {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 28px;
+    padding: 28px 0;
+    border-bottom: 1px solid #C8B99D;
+  }
+
+  .testing-name {
+    font-size: 1.15rem;
+    color: #192C35;
+    font-weight: bold;
+  }
+
+  .testing-role {
+    display: block;
+    font: .76rem/1.6 Arial, sans-serif;
+    color: #896B3D;
+    margin-top: 6px;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+  }
+
+  .testing-finding p {
+    margin: 0 0 11px;
+    color: #46595D;
+    font: .98rem/1.8 Arial, sans-serif;
+  }
+
+  .testing-finding p:last-child {
+    margin-bottom: 0;
+  }
+
+  .testing-finding strong {
+    color: #192C35;
+  }
+
+  /* Lessons and next steps */
+
+  .testing-lessons {
+    margin-top: 64px;
+    background: #192C35;
+    color: #F7F3E9;
+    padding: 42px;
+    border-top: 3px solid #B99859;
+  }
+
+  .testing-lessons h3 {
+    margin: 0 0 16px;
+    color: #F7F3E9;
+    font-size: 1.8rem;
+  }
+
+  .testing-lessons > p {
+    margin: 0 0 25px;
+    color: #D9E0DC;
+    font: .98rem/1.8 Arial, sans-serif;
+  }
+
+  .testing-next-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 30px;
+  }
+
+  .testing-next-item {
+    border-left: 2px solid #B99859;
+    padding: 4px 0 4px 16px;
+    font: .94rem/1.7 Arial, sans-serif;
+    color: #E4E6DF;
+  }
+
+  .testing-note {
+    margin-top: 24px;
+    color: #D4C19D;
+    font: italic .87rem/1.65 Arial, sans-serif;
+  }
+
+  @media (max-width: 700px) {
+    .testing {
+      padding: 65px 20px;
+    }
+
+    .testing-finding {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .testing-lessons {
+      padding: 28px 22px;
+    }
+
+    .testing-next-list {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .testing-proof {
+      grid-template-columns: 1fr;
+    }
+
+    .testing-proof-item + .testing-proof-item {
+      border-left: 0;
+      border-top: 1px solid #D2C5AC;
+    }
+  }
+</style>
+
+<section class="testing" id="testing">
+
+  <div class="testing-inner">
+
+    <!-- SECTION INTRODUCTION -->
+
+    <div class="testing-heading">
+
+      <p class="label">
+        III · Peer Testing &amp; Results
+      </p>
+
+      <h2>Tested by Real Students</h2>
+
+      <p class="testing-intro">
+        A working prototype is only the beginning.
+        I invited three classmates to explore
+        OmniScholarium and provide independent feedback.
+        Their observations helped distinguish
+        functioning features from areas that still
+        needed clearer design, explanations, and testing.
+      </p>
+
+    </div>
+
+    <!-- TESTING HIGHLIGHTS -->
+
+    <div class="testing-proof">
+
+      <div class="testing-proof-item">
+        <span class="testing-proof-value">3</span>
+        <span class="testing-proof-label">
+          Independent Peer Testers
+        </span>
+      </div>
+
+      <div class="testing-proof-item">
+        <span class="testing-proof-value">60%</span>
+        <span class="testing-proof-label">
+          Calculation Verified
+        </span>
+      </div>
+
+      <div class="testing-proof-item">
+        <span class="testing-proof-value">4/4</span>
+        <span class="testing-proof-label">
+          Quiz Answers Matched Notes
+        </span>
+      </div>
+
+    </div>
+
+    <!-- PEER FEEDBACK -->
+
+    <h3 class="testing-subheading">
+      What the Testing Revealed
+    </h3>
+
+    <div class="testing-findings">
+
+      <!-- TESTER ONE -->
+
+      <article class="testing-finding">
+
+        <div>
+          <div class="testing-name">
+            Aayush Bhandari
+          </div>
+          <span class="testing-role">
+            Accuracy &amp; Function Testing
+          </span>
+        </div>
+
+        <div>
+          <p>
+            <strong>What worked:</strong>
+            Aayush confirmed that Omni correctly
+            calculated 6 out of 10 as 60%.
+            All four answers in a generated quiz
+            also matched the uploaded course notes.
+          </p>
+
+          <p>
+            <strong>What needed attention:</strong>
+            The Library displayed zero items after
+            an upload, and a 90-day reminder was
+            confusing for an assignment due in
+            five days.
+          </p>
+        </div>
+
+      </article>
+
+      <!-- TESTER TWO -->
+
+      <article class="testing-finding">
+
+        <div>
+          <div class="testing-name">
+            Landon Powell
+          </div>
+          <span class="testing-role">
+            Learning Experience
+          </span>
+        </div>
+
+        <div>
+          <p>
+            <strong>What worked:</strong>
+            Landon found the AI responses relevant
+            to the source materials and considered
+            the quiz tools useful for studying.
+          </p>
+
+          <p>
+            <strong>What could improve:</strong>
+            More precise source citations,
+            clearer upload and quiz instructions,
+            and better confirmation of selected
+            dates would make the experience
+            easier to trust and navigate.
+          </p>
+        </div>
+
+      </article>
+
+      <!-- TESTER THREE -->
+
+      <article class="testing-finding">
+
+        <div>
+          <div class="testing-name">
+            Ahna Smith
+          </div>
+          <span class="testing-role">
+            Navigation &amp; Usability
+          </span>
+        </div>
+
+        <div>
+          <p>
+            <strong>What worked:</strong>
+            Ahna praised the simple navigation
+            and clearly labeled Library, AI Chat,
+            Practice, and Calendar areas.
+          </p>
+
+          <p>
+            <strong>Testing insight:</strong>
+            Her feedback helped validate that
+            the application's main academic
+            tools were understandable to
+            a first-time visitor.
+          </p>
+        </div>
+
+      </article>
+
+    </div>
+
+    <!-- HUMAN JUDGMENT AND IMPROVEMENT PLAN -->
+
+    <div class="testing-lessons">
+
+      <h3>Feedback Into Better Design</h3>
+
+      <p>
+        Peer testing showed me that a technically
+        functional AI response does not automatically
+        create a dependable student experience.
+        Accuracy, clarity, persistence, and
+        understandable reminders all matter.
+        The next refinements are guided by
+        these real observations.
+      </p>
+
+      <div class="testing-next-list">
+
+        <div class="testing-next-item">
+          Improve Library upload visibility
+          and confirmation.
+        </div>
+
+        <div class="testing-next-item">
+          Make reminder timing and selected
+          dates easier to understand.
+        </div>
+
+        <div class="testing-next-item">
+          Strengthen source citation clarity
+          for AI-generated answers.
+        </div>
+
+        <div class="testing-next-item">
+          Add clearer instructions for uploads,
+          quizzes, and study workflows.
+        </div>
+
+      </div>
+
+      <div class="testing-note">
+        These are testing-informed improvements
+        and development priorities, not claims
+        that every issue has already been resolved.
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- END STEP 6 -->
+
 </main>
 
 <!-- FOOTER -->
