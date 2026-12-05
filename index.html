@@ -393,6 +393,317 @@
 
     </section>
 
+<!-- STEP 5: INTERACTIVE PROJECT OVERVIEW -->
+
+<style>
+  .toolkit {
+    padding: 90px 26px;
+    background: #F1ECE1;
+    border-top: 1px solid #D8CCB6;
+  }
+
+  .toolkit-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+
+  .toolkit-heading {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .toolkit-heading h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin: 15px 0;
+  }
+
+  .toolkit-heading p {
+    font: 1rem/1.8 Arial, sans-serif;
+    color: #58676A;
+  }
+
+  .toolkit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .toolkit-card {
+    background: #F9F5EB;
+    border: 1px solid #D6C7A8;
+    border-top: 3px solid #B99859;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform .25s ease,
+                box-shadow .25s ease;
+  }
+
+  .toolkit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(25,44,53,.1);
+  }
+
+  .toolkit-card summary {
+    padding: 28px;
+    cursor: pointer;
+    list-style: none;
+    min-height: 180px;
+  }
+
+  .toolkit-card summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .toolkit-card summary:focus-visible {
+    outline: 3px solid #315760;
+    outline-offset: -4px;
+  }
+
+  .toolkit-icon {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 18px;
+  }
+
+  .toolkit-card h3 {
+    font-size: 1.4rem;
+    margin: 0 0 8px;
+    color: #192C35;
+  }
+
+  .toolkit-subtitle {
+    font: .9rem/1.6 Arial, sans-serif;
+    color: #58676A;
+  }
+
+  .toolkit-details {
+    padding: 0 28px 28px;
+    border-top: 1px solid #E5D9C4;
+    font: .94rem/1.8 Arial, sans-serif;
+    color: #384B50;
+  }
+
+  .toolkit-details p {
+    margin-top: 18px;
+  }
+
+  .toolkit-hint {
+    margin-top: 18px;
+    color: #8A6B38;
+    font: 700 .75rem Arial, sans-serif;
+    letter-spacing: .05em;
+  }
+
+  .toolkit-card[open] {
+    background: #FFF9ED;
+  }
+
+  .toolkit-footer {
+    text-align: center;
+    margin-top: 50px;
+  }
+
+  @media (max-width: 850px) {
+    .toolkit-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 580px) {
+    .toolkit-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .toolkit {
+      padding: 65px 20px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .toolkit-card {
+      transition: none;
+    }
+  }
+</style>
+
+<section class="toolkit" id="features">
+  <div class="toolkit-inner">
+
+    <div class="toolkit-heading">
+      <p class="section-label">
+        II · The Scholar's Toolkit
+      </p>
+
+      <h2>One Workspace. Many Possibilities.</h2>
+
+      <p>
+        Discover how OmniScholarium brings
+        academic organization, AI assistance,
+        and independent learning together.
+        Select a card to explore its purpose.
+      </p>
+    </div>
+
+    <div class="toolkit-grid">
+
+      <details class="toolkit-card">
+        <summary>
+          <span class="toolkit-icon">📚</span>
+          <h3>The Library</h3>
+          <div class="toolkit-subtitle">
+            Organize your academic knowledge.
+          </div>
+          <div class="toolkit-hint">
+            EXPLORE FEATURE +
+          </div>
+        </summary>
+        <div class="toolkit-details">
+          <p>
+            Upload supported course materials,
+            create folders, and organize documents
+            by course. Keep important resources
+            accessible and archive materials
+            for later reference.
+          </p>
+        </div>
+      </details>
+
+      <details class="toolkit-card">
+        <summary>
+          <span class="toolkit-icon">🎓</span>
+          <h3>Omni AI</h3>
+          <div class="toolkit-subtitle">
+            Ask questions. Explore ideas.
+          </div>
+          <div class="toolkit-hint">
+            EXPLORE FEATURE +
+          </div>
+        </summary>
+        <div class="toolkit-details">
+          <p>
+            Ask questions about uploaded readings
+            and notes. Omni uses relevant
+            document excerpts to generate
+            explanations and supporting
+            source references.
+          </p>
+          <p>
+            Students should review the cited
+            material to verify AI responses.
+          </p>
+        </div>
+      </details>
+
+      <details class="toolkit-card">
+        <summary>
+          <span class="toolkit-icon">🧠</span>
+          <h3>Practice Atelier</h3>
+          <div class="toolkit-subtitle">
+            Turn knowledge into understanding.
+          </div>
+          <div class="toolkit-hint">
+            EXPLORE FEATURE +
+          </div>
+        </summary>
+        <div class="toolkit-details">
+          <p>
+            Generate quizzes, flashcards,
+            and guided practice from selected
+            learning materials. Review answers,
+            practice retrieval, and revisit
+            important concepts.
+          </p>
+        </div>
+      </details>
+
+      <details class="toolkit-card">
+        <summary>
+          <span class="toolkit-icon">🗓️</span>
+          <h3>Academic Calendar</h3>
+          <div class="toolkit-subtitle">
+            Give every academic goal its time.
+          </div>
+          <div class="toolkit-hint">
+            EXPLORE FEATURE +
+          </div>
+        </summary>
+        <div class="toolkit-details">
+          <p>
+            Create assignments, exams,
+            and study events. Review
+            AI-suggested deadlines before
+            saving them and customize
+            reminder settings.
+          </p>
+          <p>
+            Calendar export is available for
+            importing events into other
+            calendar services.
+          </p>
+        </div>
+      </details>
+
+      <details class="toolkit-card">
+        <summary>
+          <span class="toolkit-icon">📈</span>
+          <h3>Learning Progress</h3>
+          <div class="toolkit-subtitle">
+            Reflect on the learning journey.
+          </div>
+          <div class="toolkit-hint">
+            EXPLORE FEATURE +
+          </div>
+        </summary>
+        <div class="toolkit-details">
+          <p>
+            Review recorded quiz attempts,
+            scores, and study activity.
+            Identify areas that may benefit
+            from additional practice while
+            keeping control of study history.
+          </p>
+        </div>
+      </details>
+
+      <details class="toolkit-card">
+        <summary>
+          <span class="toolkit-icon">🗃️</span>
+          <h3>Academic Archive</h3>
+          <div class="toolkit-subtitle">
+            Preserve the work behind the learning.
+          </div>
+          <div class="toolkit-hint">
+            EXPLORE FEATURE +
+          </div>
+        </summary>
+        <div class="toolkit-details">
+          <p>
+            Archive and restore course materials.
+            Manage completed practice records
+            and select whether eligible quiz
+            scores remain part of the
+            course performance history.
+          </p>
+        </div>
+      </details>
+
+    </div>
+
+    <div class="toolkit-footer">
+      <a class="cta"
+         href="https://omnischolarium.streamlit.app/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Experience the Academic Workspace ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- END STEP 5 -->
+
   </main>
 
   <footer>
