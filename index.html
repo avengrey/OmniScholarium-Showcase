@@ -1,2708 +1,2316 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#192c35">
-<meta name="description" content="OmniScholarium final project showcase">
-<title>OmniScholarium | The Scholar's Vision</title>
-
-<style>
-:root {
-  --navy: #192c35;
-  --teal: #315760;
-  --paper: #eae5d9;
-  --gold: #b99859;
-  --ink: #26343a;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  color: var(--ink);
-  background: var(--paper);
-  font: 1rem/1.7 Georgia, serif;
-}
-
-a {
-  color: inherit;
-}
-
-/* HEADER */
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: #192c35f7;
-  border-bottom: 2px solid var(--gold);
-}
-
-nav {
-  max-width: 1200px;
-  min-height: 76px;
-  padding: 14px 24px;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-}
-
-.brand {
-  font-size: 1.3rem;
-  color: #f7f3e9;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.brand span {
-  color: var(--gold);
-}
-
-.navlink {
-  font: 700 .85rem Arial, sans-serif;
-  color: #f7f3e9;
-  padding: 10px 16px;
-  border: 1px solid var(--gold);
-  border-radius: 5px;
-  text-decoration: none;
-}
-
-.navlink:hover,
-.navlink:focus-visible {
-  background: var(--gold);
-  color: var(--navy);
-}
-
-/* HERO */
-
-.hero {
-  min-height: 75vh;
-  display: grid;
-  place-items: center;
-  padding: 80px 24px;
-  text-align: center;
-  color: #f7f3e9;
-  background:
-    radial-gradient(
-      ellipse at 80% 20%,
-      #b998592a,
-      transparent 50%
-    ),
-    linear-gradient(
-      125deg,
-      #152630,
-      #28454e 65%,
-      #315760
-    );
-}
-
-.hero-inner {
-  max-width: 950px;
-}
-
-.ornament {
-  font-size: 1.8rem;
-  letter-spacing: .6em;
-  color: var(--gold);
-}
-
-.eyebrow,
-.label {
-  font: 700 .75rem Arial, sans-serif;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: #d7bf8b;
-}
-
-h1 {
-  font-size: clamp(3rem, 7vw, 6rem);
-  line-height: 1.1;
-  margin: 14px 0;
-}
-
-.tagline {
-  color: #d7c49b;
-  font-size: 1.2rem;
-}
-
-.rule {
-  height: 2px;
-  width: 100px;
-  background: var(--gold);
-  margin: 30px auto;
-}
-
-.hero h2 {
-  max-width: 800px;
-  margin: 0 auto 20px;
-  font-size: clamp(1.5rem, 3.2vw, 2.8rem);
-  line-height: 1.3;
-  font-weight: normal;
-}
-
-.hero-desc {
-  max-width: 670px;
-  margin: 0 auto 35px;
-  color: #dbe0db;
-  font: 1.05rem/1.8 Arial, sans-serif;
-}
-
-.cta {
-  display: inline-block;
-  padding: 15px 26px;
-  background: var(--gold);
-  color: var(--navy);
-  border-radius: 5px;
-  text-decoration: none;
-  font: 700 .94rem Arial, sans-serif;
-}
-
-.cta:hover,
-.cta:focus-visible {
-  background: #dfc48d;
-}
-
-/* SECTION I — THE PURPOSE */
-
-.purpose {
-  max-width: 1120px;
-  margin: auto;
-  padding: 85px 26px;
-  text-align: center;
-}
-
-.label {
-  color: #84662f;
-}
-
-.purpose h2,
-.toolkit h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.25;
-  margin: 16px 0 22px;
-}
-
-.purpose-intro {
-  max-width: 780px;
-  margin: auto;
-  color: #58676a;
-  font: 1.05rem/1.9 Arial, sans-serif;
-}
-
-/* Open editorial layout — no numbered cards */
-
-.purpose-row {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 30px;
-  margin: 55px auto 0;
-  max-width: 940px;
-}
-
-.purpose-item {
-  text-align: center;
-}
-
-.purpose-item h3 {
-  font-size: 1.3rem;
-  margin: 0 0 5px;
-}
-
-.purpose-item p {
-  margin: 0;
-  color: #58676a;
-  font: .92rem/1.65 Arial, sans-serif;
-}
-
-.purpose-icon {
-  width: 88px;
-  height: 88px;
-  margin: 0 auto 18px;
-  display: grid;
-  place-items: center;
-  border: 1px solid;
-  border-radius: 20px;
-  transition: transform .2s;
-}
-
-.purpose-icon svg {
-  width: 46px;
-  height: 46px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.7;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.purpose-item:hover .purpose-icon {
-  transform: translateY(-4px);
-}
-
-/* Heritage icon colors */
-
-.organize {
-  background: #d5ded8;
-  border-color: #9cb8ab;
-  color: #295b51;
-}
-
-.understand {
-  background: #e3d9cf;
-  border-color: #bfa0a4;
-  color: #78434a;
-}
-
-.plan {
-  background: #e8dec6;
-  border-color: #c9ac78;
-  color: #96703a;
-}
-
-/* SECTION II — THE SCHOLAR'S TOOLKIT */
-
-.toolkit {
-  background: #f1ece1;
-  border-top: 1px solid #d8ccb6;
-  padding: 85px 26px;
-}
-
-.toolkit-inner {
-  max-width: 1120px;
-  margin: auto;
-}
-
-.toolkit-heading {
-  text-align: center;
-  margin-bottom: 45px;
-}
-
-.toolkit-heading > p:last-child {
-  max-width: 740px;
-  margin: auto;
-  color: #58676a;
-  font: 1rem/1.8 Arial, sans-serif;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  align-items: start;
-}
-
-.card {
-  background: #f9f5eb;
-  border: 1px solid #d6c7a8;
-  border-top: 3px solid var(--gold);
-  border-radius: 10px;
-  overflow: hidden;
-  transition: box-shadow .2s, transform .2s;
-}
-
-.card:hover {
-  box-shadow: 0 10px 25px #192c351a;
-  transform: translateY(-3px);
-}
-
-.card summary {
-  padding: 25px;
-  cursor: pointer;
-  list-style: none;
-  min-height: 185px;
-}
-
-.card summary::-webkit-details-marker {
-  display: none;
-}
-
-.card summary:focus-visible {
-  outline: 3px solid var(--teal);
-  outline-offset: -4px;
-}
-
-.card h3 {
-  font-size: 1.3rem;
-  margin: 5px 0;
-  color: var(--navy);
-}
-
-.card .icon {
-  display: block;
-  font-size: 2rem;
-  margin-bottom: 14px;
-}
-
-.subtitle {
-  font: .9rem/1.6 Arial, sans-serif;
-  color: #58676a;
-}
-
-.hint {
-  margin-top: 15px;
-  font: 700 .75rem Arial, sans-serif;
-  letter-spacing: .05em;
-  color: #8a6b38;
-}
-
-.card[open] {
-  background: #fff9ed;
-}
-
-.card-body {
-  padding: 0 25px 25px;
-  border-top: 1px solid #e5d9c4;
-  font: .94rem/1.8 Arial, sans-serif;
-  color: #384b50;
-}
-
-.card-body p {
-  margin-top: 18px;
-}
-
-.try-link {
-  display: inline-block;
-  margin-top: 8px;
-  background: var(--teal);
-  border-radius: 5px;
-  padding: 10px 15px;
-  color: white;
-  text-decoration: none;
-  font: 700 .82rem Arial, sans-serif;
-}
-
-.try-link:hover,
-.try-link:focus-visible {
-  background: var(--navy);
-}
-
-.toolkit-footer {
-  text-align: center;
-  margin-top: 45px;
-}
-
-/* FOOTER */
-
-footer {
-  text-align: center;
-  background: var(--navy);
-  color: #d7dccf;
-  padding: 30px 20px;
-  border-top: 2px solid var(--gold);
-  font: .85rem Arial, sans-serif;
-}
-
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 850px) {
-  .cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 600px) {
-  .cards,
-  .purpose-row {
-    grid-template-columns: 1fr;
-  }
-
-  .purpose-row {
-    gap: 26px;
-  }
-
-  nav {
-    padding: 12px 14px;
-  }
-
-  .brand {
-    font-size: 1rem;
-  }
-
-  .navlink {
-    padding: 8px;
-    font-size: .74rem;
-  }
-
-  .purpose,
-  .toolkit {
-    padding: 60px 20px;
-  }
-
-  .card summary {
-    min-height: auto;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .purpose-icon,
-  .card {
-    transition: none;
-  }
-
-  .purpose-item:hover .purpose-icon,
-  .card:hover {
-    transform: none;
-  }
-}
-
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#192C35">
+
+  <meta
+    name="description"
+    content="OmniScholarium is an AI-powered academic companion. Study smarter, learn differently, and explore a new approach to learning."
+  >
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="omnischolarium-icon.webp.png"
+  >
+
+  <title>OmniScholarium | Study Smarter. Learn Differently.</title>
+
+  <style>
+    /* ==========================================
+       OMNISCHOLARIUM — DESIGN SYSTEM
+       ========================================== */
+
+    :root {
+      --navy: #192C35;
+      --deep-navy: #14252D;
+      --teal: #315760;
+      --parchment: #EAE5D9;
+      --light-parchment: #F1ECE1;
+      --paper: #F9F5EB;
+      --gold: #B99859;
+      --light-gold: #D8BD86;
+      --ink: #26343A;
+      --muted: #58676A;
+      --line: #D6C8AE;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--parchment);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button,
+    a,
+    summary {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      margin: 0;
+      color: #866735;
+      font: 700 .76rem/1.5 Arial, sans-serif;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .section-heading {
+      margin: 15px 0 20px;
+      font: normal clamp(2rem, 4vw, 3.2rem)/1.2 Georgia, serif;
+      color: var(--navy);
+    }
+
+    .section-intro {
+      max-width: 780px;
+      margin: 0 auto;
+      color: var(--muted);
+      font: 1.02rem/1.9 Arial, sans-serif;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 25px;
+      border: 1px solid var(--gold);
+      border-radius: 5px;
+      background: var(--gold);
+      color: var(--navy);
+      text-decoration: none;
+      font: 700 .92rem Arial, sans-serif;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    .btn:hover {
+      background: #DDC18A;
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================
+       HEADER & BRAND LOGO
+       ========================================== */
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #192C35;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .top-nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 25px;
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      display: block;
+      width: 46px;
+      height: 46px;
+      object-fit: cover;
+      border-radius: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      color: #F7F3E9;
+      font: bold clamp(1rem, 2vw, 1.35rem) Georgia, serif;
+    }
+
+    .nav-launch {
+      display: inline-block;
+      flex-shrink: 0;
+      padding: 10px 15px;
+      color: #F7F3E9;
+      border: 1px solid var(--gold);
+      border-radius: 5px;
+      text-decoration: none;
+      font: 700 .82rem Arial, sans-serif;
+      transition: background .2s ease;
+    }
+
+    .nav-launch:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    /* ==========================================
+       HERO
+       ========================================== */
+
+    .hero {
+      position: relative;
+      min-height: 78vh;
+      display: grid;
+      place-items: center;
+      padding: 90px 25px 105px;
+      overflow: hidden;
+      text-align: center;
+      color: #F7F3E9;
+      background:
+        radial-gradient(
+          ellipse at 80% 12%,
+          rgba(185, 152, 89, .16),
+          transparent 48%
+        ),
+        linear-gradient(
+          130deg,
+          #14252D,
+          #27444D 65%,
+          #315760
+        );
+    }
+
+    .hero-inner {
+      max-width: 960px;
+      margin: auto;
+    }
+
+    .hero-emblem {
+      display: block;
+      width: clamp(115px, 17vw, 172px);
+      height: auto;
+      margin: 0 auto 24px;
+      border-radius: 18px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, .15);
+    }
+
+    .hero-eyebrow {
+      color: #D4B578;
+      font: 700 .76rem Arial, sans-serif;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 13px 0 5px;
+      color: #F7F3E9;
+      font: normal clamp(3rem, 7.5vw, 6rem)/1.1 Georgia, serif;
+      letter-spacing: -.025em;
+    }
+
+    .hero-tagline {
+      margin: 12px 0 0;
+      color: #D8C49B;
+      font: italic clamp(1rem, 2vw, 1.25rem) Georgia, serif;
+    }
+
+    .hero-divider {
+      width: 88px;
+      height: 2px;
+      margin: 34px auto;
+      background: var(--gold);
+    }
+
+    .hero-headline {
+      max-width: 860px;
+      margin: 0 auto 22px;
+      color: #F7F3E9;
+      font: normal clamp(1.9rem, 4vw, 3.2rem)/1.25 Georgia, serif;
+    }
+
+    .hero-description {
+      max-width: 680px;
+      margin: 0 auto 34px;
+      color: #D8E1DF;
+      font: 1.02rem/1.85 Arial, sans-serif;
+    }
+
+    /* ==========================================
+       SECTION I — PURPOSE
+       ========================================== */
+
+    .purpose {
+      padding: 90px 26px;
+      text-align: center;
+      background: var(--parchment);
+    }
+
+    .purpose-path {
+      max-width: 950px;
+      margin: 55px auto 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 35px;
+    }
+
+    .purpose-item {
+      text-align: center;
+      padding: 8px;
+    }
+
+    .purpose-icon {
+      width: 90px;
+      height: 90px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 20px;
+      border: 1px solid;
+      border-radius: 21px;
+      transition: transform .25s ease;
+    }
+
+    .purpose-item:hover .purpose-icon {
+      transform: translateY(-4px);
+    }
+
+    .purpose-icon svg {
+      width: 46px;
+      height: 46px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .organize-icon {
+      color: #295B51;
+      background: #D5DED8;
+      border-color: #9CB8AB;
+    }
+
+    .understand-icon {
+      color: #78434A;
+      background: #E3D9CF;
+      border-color: #BFA0A4;
+    }
+
+    .plan-icon {
+      color: #96703A;
+      background: #E8DEC6;
+      border-color: #C9AC78;
+    }
+
+    .purpose-item h3 {
+      margin: 0 0 7px;
+      font-size: 1.35rem;
+      color: var(--navy);
+    }
+
+    .purpose-item p {
+      margin: 0;
+      color: var(--muted);
+      font: .94rem/1.7 Arial, sans-serif;
+    }
+
+    /* ==========================================
+       SECTION II — FEATURES
+       ========================================== */
+
+    .toolkit {
+      padding: 95px 26px;
+      background: var(--light-parchment);
+      border-top: 1px solid #D8CCB6;
+    }
+
+    .toolkit-heading {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .toolkit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: start;
+      gap: 20px;
+    }
+
+    .toolkit-card {
+      border: 1px solid #D6C7A8;
+      border-top: 3px solid var(--gold);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--paper);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .toolkit-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(25, 44, 53, .1);
+    }
+
+    .toolkit-card[open] {
+      background: #FFF9EF;
+    }
+
+    .toolkit-card summary {
+      min-height: 187px;
+      padding: 27px;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .toolkit-card summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .toolkit-icon {
+      display: block;
+      margin-bottom: 16px;
+      font-size: 2rem;
+    }
+
+    .toolkit-card h3 {
+      margin: 0 0 7px;
+      font-size: 1.35rem;
+      color: var(--navy);
+    }
+
+    .toolkit-subtitle {
+      color: var(--muted);
+      font: .9rem/1.65 Arial, sans-serif;
+    }
+
+    .toolkit-hint {
+      margin-top: 16px;
+      color: #8A6B38;
+      font: 700 .75rem Arial, sans-serif;
+      letter-spacing: .06em;
+    }
+
+    .toolkit-card[open] .toolkit-hint {
+      color: var(--teal);
+    }
+
+    .toolkit-details {
+      padding: 0 27px 27px;
+      border-top: 1px solid #E5D9C4;
+      color: #405358;
+      font: .94rem/1.85 Arial, sans-serif;
+    }
+
+    .toolkit-details p {
+      margin: 20px 0;
+    }
+
+    .try-link {
+      display: inline-block;
+      padding: 11px 16px;
+      border-radius: 5px;
+      background: var(--teal);
+      color: white;
+      text-decoration: none;
+      font: 700 .8rem Arial, sans-serif;
+    }
+
+    .try-link:hover {
+      background: var(--navy);
+    }
+
+    .toolkit-footer {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    /* ==========================================
+       SECTION III — PEER TESTING
+       ========================================== */
+
+    .testing {
+      padding: 95px 26px;
+      background: var(--parchment);
+      border-top: 1px solid var(--line);
+    }
+
+    .testing-heading {
+      max-width: 800px;
+      margin: 0 auto 55px;
+      text-align: center;
+    }
+
+    .testing-proof {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-bottom: 65px;
+      border-top: 1px solid #BCA779;
+      border-bottom: 1px solid #BCA779;
+    }
+
+    .testing-proof-item {
+      padding: 28px 15px;
+      text-align: center;
+    }
+
+    .testing-proof-item + .testing-proof-item {
+      border-left: 1px solid #D2C5AC;
+    }
+
+    .proof-value {
+      display: block;
+      color: var(--teal);
+      font: normal clamp(2rem, 4vw, 2.9rem) Georgia, serif;
+    }
+
+    .proof-label {
+      display: block;
+      margin-top: 8px;
+      color: #657076;
+      font: 700 .75rem Arial, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+    }
+
+    .testing-subheading {
+      margin: 0 0 27px;
+      color: var(--navy);
+      font-size: 1.75rem;
+    }
+
+    .testing-findings {
+      border-top: 1px solid #C8B99D;
+    }
+
+    .testing-finding {
+      display: grid;
+      grid-template-columns: 195px minmax(0, 1fr);
+      gap: 27px;
+      padding: 28px 0;
+      border-bottom: 1px solid #C8B99D;
+    }
+
+    .testing-name {
+      font-size: 1.14rem;
+      font-weight: bold;
+      color: var(--navy);
+    }
+
+    .testing-role {
+      display: block;
+      margin-top: 6px;
+      color: #896B3D;
+      font: .74rem/1.6 Arial, sans-serif;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .testing-finding p {
+      margin: 0 0 12px;
+      color: #46595D;
+      font: .97rem/1.8 Arial, sans-serif;
+    }
+
+    .testing-finding p:last-child {
+      margin-bottom: 0;
+    }
+
+    .testing-finding strong {
+      color: var(--navy);
+    }
+
+    .testing-lessons {
+      margin-top: 65px;
+      padding: 43px;
+      background: var(--navy);
+      border-top: 3px solid var(--gold);
+      color: #F7F3E9;
+    }
+
+    .testing-lessons h3 {
+      margin: 0 0 16px;
+      color: #F7F3E9;
+      font-size: 1.8rem;
+    }
+
+    .testing-lessons > p {
+      margin: 0 0 26px;
+      color: #D9E0DC;
+      font: .97rem/1.85 Arial, sans-serif;
+    }
+
+    .testing-next-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 28px;
+    }
+
+    .testing-next-item {
+      padding-left: 15px;
+      border-left: 2px solid var(--gold);
+      color: #E4E6DF;
+      font: .92rem/1.75 Arial, sans-serif;
+    }
+
+    .testing-note {
+      margin-top: 25px;
+      color: #D4C19D;
+      font: italic .85rem/1.7 Arial, sans-serif;
+    }
+
+    /* ==========================================
+       SECTION IV — AI DEVELOPMENT WORKFLOW
+       ========================================== */
+
+    .workflow {
+      padding: 100px 26px;
+      border-top: 3px solid var(--gold);
+      background:
+        radial-gradient(
+          ellipse at 85% 10%,
+          rgba(185, 152, 89, .12),
+          transparent 42%
+        ),
+        linear-gradient(
+          145deg,
+          #192C35,
+          #223E47 58%,
+          #192C35
+        );
+      color: #F7F3E9;
+    }
+
+    .workflow-heading {
+      max-width: 850px;
+      margin: 0 auto 65px;
+      text-align: center;
+    }
+
+    .workflow .section-label {
+      color: #D4B578;
+    }
+
+    .workflow .section-heading {
+      color: #F7F3E9;
+    }
+
+    .workflow .section-intro {
+      color: #D8E0DC;
+    }
+
+    .workflow-subheading {
+      margin: 0 0 13px;
+      color: #F7F3E9;
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      font-weight: normal;
+    }
+
+    .workflow-description {
+      max-width: 800px;
+      margin: 0 0 35px;
+      color: #CEDAD6;
+      font: .97rem/1.85 Arial, sans-serif;
+    }
+
+    .responsibility-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 85px;
+    }
+
+    .responsibility-item {
+      padding: 29px 26px;
+      background: rgba(248, 244, 232, .055);
+      border: 1px solid rgba(218, 199, 156, .24);
+      border-top: 3px solid var(--gold);
+      border-radius: 4px;
+    }
+
+    .responsibility-item.human {
+      border-top-color: #9CB8AB;
+    }
+
+    .responsibility-item.hybrid {
+      border-top-color: #C8A1A7;
+    }
+
+    .responsibility-item.handoff {
+      border-top-color: #D6B777;
+    }
+
+    .responsibility-symbol {
+      display: inline-block;
+      margin-bottom: 17px;
+      color: #E9D4A3;
+      font-size: 1.8rem;
+    }
+
+    .responsibility-item h4 {
+      margin: 0 0 8px;
+      color: #F7F3E9;
+      font: normal 1.45rem Georgia, serif;
+    }
+
+    .responsibility-tag {
+      display: block;
+      margin-bottom: 19px;
+      color: #D4B578;
+      font: 700 .7rem/1.5 Arial, sans-serif;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .responsibility-item p {
+      margin: 0;
+      color: #D5DFDB;
+      font: .92rem/1.85 Arial, sans-serif;
+    }
+
+    /* Workflow diagram */
+
+    .workflow-diagram {
+      margin-bottom: 85px;
+      padding: 42px 34px;
+      background: #F4F0E6;
+      border-top: 4px solid var(--gold);
+      border-radius: 5px;
+      color: var(--navy);
+    }
+
+    .diagram-heading {
+      margin-bottom: 35px;
+      text-align: center;
+    }
+
+    .diagram-heading h3 {
+      margin: 0 0 10px;
+      color: var(--navy);
+      font-size: 1.85rem;
+    }
+
+    .diagram-heading p {
+      margin: 0;
+      color: var(--muted);
+      font: .94rem/1.8 Arial, sans-serif;
+    }
+
+    .workflow-nodes {
+      display: grid;
+      grid-template-columns:
+        minmax(0, 1fr) 24px
+        minmax(0, 1fr) 24px
+        minmax(0, 1fr) 24px
+        minmax(0, 1fr);
+      align-items: center;
+      gap: 9px;
+    }
+
+    .workflow-node {
+      min-width: 0;
+      min-height: 190px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 21px 12px;
+      background: #FFFCF5;
+      border: 1px solid #D7C8A9;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    .workflow-node-icon {
+      font-size: 1.85rem;
+      margin-bottom: 13px;
+    }
+
+    .workflow-node h4 {
+      margin: 0 0 9px;
+      color: var(--navy);
+      font: bold 1.05rem Georgia, serif;
+    }
+
+    .workflow-node p {
+      margin: 0;
+      color: #59686B;
+      font: .8rem/1.65 Arial, sans-serif;
+    }
+
+    .workflow-arrow {
+      text-align: center;
+      color: #9A7840;
+      font: bold 1.55rem Georgia, serif;
+    }
+
+    .workflow-human-check {
+      margin-top: 25px;
+      padding: 18px 22px;
+      background: #E5E9E1;
+      border-left: 3px solid var(--teal);
+      color: #315760;
+      font: .92rem/1.8 Arial, sans-serif;
+    }
+
+    /* Development timeline */
+
+    .development-timeline {
+      margin: 35px 0 80px 10px;
+      padding-left: 34px;
+      border-left: 1px solid #9C8051;
+    }
+
+    .development-event {
+      position: relative;
+      padding: 0 0 34px 15px;
+    }
+
+    .development-event:last-child {
+      padding-bottom: 0;
+    }
+
+    .development-event::before {
+      content: "";
+      position: absolute;
+      top: 8px;
+      left: -41px;
+      width: 11px;
+      height: 11px;
+      background: #223E47;
+      border: 2px solid #D9BD82;
+      border-radius: 50%;
+    }
+
+    .development-event h4 {
+      margin: 0 0 9px;
+      color: #F4E6C8;
+      font: normal 1.3rem Georgia, serif;
+    }
+
+    .development-event p {
+      max-width: 850px;
+      margin: 0;
+      color: #CFDAD7;
+      font: .94rem/1.85 Arial, sans-serif;
+    }
+
+    .automation-boundary {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      padding: 35px;
+      background: rgba(0, 0, 0, .12);
+      border: 1px solid rgba(218, 199, 156, .35);
+    }
+
+    .automation-boundary h3 {
+      margin: 0 0 13px;
+      color: #F3DFC0;
+      font: normal 1.45rem Georgia, serif;
+    }
+
+    .automation-boundary p {
+      margin: 0;
+      color: #D6DFDB;
+      font: .94rem/1.85 Arial, sans-serif;
+    }
+
+    .boundary-status {
+      display: block;
+      margin-bottom: 12px;
+      color: #D1B478;
+      font: 700 .7rem Arial, sans-serif;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    /* ==========================================
+       SECTION V — REFLECTION & VISION
+       ========================================== */
+
+    .vision {
+      padding: 100px 26px;
+      background: var(--light-parchment);
+      color: var(--navy);
+    }
+
+    .vision-heading {
+      max-width: 800px;
+      margin: 0 auto 65px;
+      text-align: center;
+    }
+
+    .vision-reflection {
+      display: grid;
+      grid-template-columns: minmax(220px, .75fr) minmax(0, 1.5fr);
+      gap: 60px;
+      padding-bottom: 65px;
+      border-bottom: 1px solid #CCBFA5;
+    }
+
+    .vision-side-label {
+      display: block;
+      margin-bottom: 15px;
+      color: #8A6B38;
+      font: 700 .75rem Arial, sans-serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .vision-reflection h3,
+    .vision-future h3 {
+      margin: 0 0 18px;
+      color: var(--navy);
+      font: normal clamp(1.7rem, 3vw, 2.3rem)/1.3 Georgia, serif;
+    }
+
+    .vision-reflection-text p {
+      margin: 0 0 20px;
+      color: #45585C;
+      font: .98rem/1.9 Arial, sans-serif;
+    }
+
+    .vision-statement {
+      max-width: 900px;
+      margin: 62px auto;
+      padding: 29px 36px;
+      border-left: 3px solid var(--gold);
+      border-right: 3px solid var(--gold);
+      text-align: center;
+      color: var(--teal);
+      font: italic clamp(1.4rem, 3vw, 2rem)/1.5 Georgia, serif;
+    }
+
+    .vision-future {
+      padding-top: 55px;
+      border-top: 1px solid #CCBFA5;
+    }
+
+    .vision-future > p {
+      max-width: 780px;
+      color: #53666A;
+      font: .98rem/1.85 Arial, sans-serif;
+    }
+
+    .vision-roadmap {
+      margin-top: 35px;
+      border-top: 1px solid #C8B99D;
+    }
+
+    .vision-roadmap-item {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 35px;
+      padding: 25px 0;
+      border-bottom: 1px solid #C8B99D;
+    }
+
+    .vision-roadmap-item h4 {
+      margin: 0;
+      color: var(--teal);
+      font: normal 1.2rem/1.45 Georgia, serif;
+    }
+
+    .vision-roadmap-item p {
+      margin: 0;
+      color: #45585C;
+      font: .95rem/1.8 Arial, sans-serif;
+    }
+
+    .vision-origins {
+      margin-top: 65px;
+      padding: 27px 32px;
+      background: #E7E0D2;
+      border-left: 3px solid var(--gold);
+    }
+
+    .vision-origins h3 {
+      margin: 0 0 10px;
+      font: normal 1.25rem Georgia, serif;
+    }
+
+    .vision-origins p {
+      margin: 0;
+      color: #53666A;
+      font: .92rem/1.8 Arial, sans-serif;
+    }
+
+    .vision-cta {
+      margin-top: 70px;
+      padding: 60px 30px;
+      text-align: center;
+      background: var(--navy);
+      border-top: 3px solid var(--gold);
+    }
+
+    .vision-cta h3 {
+      margin: 0 0 15px;
+      color: #F7F3E9;
+      font: normal clamp(1.8rem, 3.5vw, 2.7rem)/1.3 Georgia, serif;
+    }
+
+    .vision-cta p {
+      max-width: 600px;
+      margin: 0 auto 28px;
+      color: #D7DFDC;
+      font: .98rem/1.8 Arial, sans-serif;
+    }
+
+    /* ==========================================
+       PROFESSIONAL FOOTER
+       ========================================== */
+
+    .site-footer {
+      padding: 45px 26px 25px;
+      background: var(--deep-navy);
+      color: #D5DED9;
+      border-top: 1px solid #9A7B45;
+      font-family: Arial, sans-serif;
+    }
+
+    .site-footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .footer-main {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 35px;
+      padding-bottom: 33px;
+      border-bottom: 1px solid rgba(213, 222, 217, .18);
+    }
+
+    .footer-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 12px;
+    }
+
+    .footer-logo {
+      width: 56px;
+      height: 56px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .footer-brand {
+      margin: 0;
+      color: #F7F3E9;
+      font: normal 1.55rem Georgia, serif;
+    }
+
+    .footer-tagline {
+      margin: 0 0 12px;
+      color: #D6C19A;
+      font: italic 1rem Georgia, serif;
+    }
+
+    .footer-description {
+      max-width: 435px;
+      margin: 0;
+      color: #AFC0BF;
+      font: .86rem/1.75 Arial, sans-serif;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 15px 25px;
+      padding-top: 12px;
+    }
+
+    .footer-links a {
+      color: #E9E4D7;
+      text-decoration: none;
+      font: .86rem Arial, sans-serif;
+    }
+
+    .footer-links a:hover {
+      color: #D4B578;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-top: 24px;
+      color: #A9BAB8;
+      font: .8rem/1.7 Arial, sans-serif;
+    }
+
+    .footer-bottom p {
+      margin: 0;
+    }
+
+    /* ==========================================
+       RESPONSIVE
+       ========================================== */
+
+    @media (max-width: 900px) {
+      .toolkit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .responsibility-grid,
+      .automation-boundary {
+        grid-template-columns: 1fr;
+      }
+
+      .workflow-nodes {
+        max-width: 500px;
+        margin: 0 auto;
+        grid-template-columns: 1fr;
+      }
+
+      .workflow-node {
+        min-height: 130px;
+      }
+
+      .workflow-arrow {
+        transform: rotate(90deg);
+      }
+    }
+
+    @media (max-width: 700px) {
+      .purpose,
+      .toolkit,
+      .testing,
+      .workflow,
+      .vision {
+        padding: 70px 20px;
+      }
+
+      .purpose-path,
+      .toolkit-grid,
+      .vision-reflection,
+      .testing-next-list {
+        grid-template-columns: 1fr;
+      }
+
+      .purpose-path {
+        gap: 30px;
+      }
+
+      .testing-finding,
+      .vision-roadmap-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .vision-reflection {
+        gap: 18px;
+      }
+
+      .footer-main,
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-links {
+        justify-content: flex-start;
+      }
+
+      .testing-lessons,
+      .workflow-diagram {
+        padding: 28px 22px;
+      }
+
+      .development-timeline {
+        padding-left: 22px;
+      }
+
+      .development-event::before {
+        left: -29px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .top-nav {
+        padding: 12px 14px;
+        gap: 10px;
+      }
+
+      .brand-logo {
+        width: 36px;
+        height: 36px;
+      }
+
+      .brand-name {
+        font-size: .93rem;
+      }
+
+      .nav-launch {
+        padding: 9px;
+        font-size: .72rem;
+      }
+
+      .hero {
+        padding: 65px 18px 80px;
+      }
+
+      .testing-proof {
+        grid-template-columns: 1fr;
+      }
+
+      .testing-proof-item + .testing-proof-item {
+        border-left: 0;
+        border-top: 1px solid #D2C5AC;
+      }
+
+      .vision-statement {
+        padding: 25px 15px;
+      }
+
+      .vision-cta {
+        padding: 45px 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .btn,
+      .purpose-icon,
+      .toolkit-card {
+        transition: none;
+      }
+
+      .btn:hover,
+      .purpose-item:hover .purpose-icon,
+      .toolkit-card:hover {
+        transform: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
+  <!-- ========================================
+       HEADER
+       ======================================== -->
 
-<header>
-  <nav aria-label="Main navigation">
-    <a class="brand" href="#home">
-      <span>✦</span> OmniScholarium
-    </a>
+  <header class="site-header">
+    <nav class="top-nav" aria-label="Main navigation">
 
-    <a
-      class="navlink"
-      href="https://omnischolarium.streamlit.app/"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Launch the App ↗
-    </a>
-  </nav>
-</header>
-
-<main>
-
-<!-- HERO -->
-
-<section class="hero" id="home">
-  <div class="hero-inner">
-
-    <div class="ornament" aria-hidden="true">
-      ✦ ◈ ✦
-    </div>
-
-    <p class="eyebrow">
-      The Scholar's Vision · AI For Everyone
-    </p>
-
-    <h1>OmniScholarium</h1>
-
-    <p class="tagline">
-      Where Knowledge Meets Possibility
-    </p>
-
-    <div class="rule" aria-hidden="true"></div>
-
-    <h2>
-      AI Made the Technology Possible.<br>
-      Human Judgment Made It Useful.
-    </h2>
-
-    <p class="hero-desc">
-      An AI-powered academic companion that brings
-      organization, curiosity, and purposeful learning
-      together in one intelligent study workspace.
-    </p>
-
-    <a
-      class="cta"
-      href="https://omnischolarium.streamlit.app/"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Explore OmniScholarium ↗
-    </a>
-
-  </div>
-</section>
-
-<!-- SECTION I: THE PURPOSE -->
-
-<section class="purpose" id="about">
-
-  <p class="label">I · The Purpose</p>
-
-  <h2>A Better Way to Study</h2>
-
-  <p class="purpose-intro">
-    Students often juggle academic materials, deadlines,
-    assignments, and study preparation across disconnected
-    platforms. OmniScholarium was created to bring those
-    responsibilities together through thoughtful AI-assisted
-    learning, while keeping students in control of their
-    academic experience.
-  </p>
-
-  <div class="purpose-row">
-
-    <!-- ORGANIZE -->
-
-    <div class="purpose-item">
-
-      <div class="purpose-icon organize">
-        <svg
-          viewBox="0 0 24 24"
-          aria-label="Open book"
-          role="img"
+      <a class="brand" href="#home">
+        <img
+          class="brand-logo"
+          src="omnischolarium-icon.webp.png"
+          alt=""
+          width="46"
+          height="46"
         >
-          <path d="
-            M12 6.5
-            C9.4 4.9 6.8 4.5 3 5
-            v13
-            c3.9-.5 6.5-.1 9 1.5
-
-            M12 6.5
-            c2.6-1.6 5.2-2 9-1.5
-            v13
-            c-3.9-.5-6.5-.1-9 1.5
-
-            M12 6.5v13
-          "/>
-        </svg>
-      </div>
-
-      <h3>Organize</h3>
-      <p>Bring academic resources together.</p>
-
-    </div>
-
-    <!-- UNDERSTAND -->
-
-    <div class="purpose-item">
-
-      <div class="purpose-icon understand">
-        <svg
-          viewBox="0 0 24 24"
-          aria-label="Graduation cap"
-          role="img"
-        >
-          <path d="M2 9 12 4l10 5-10 5L2 9Z"/>
-          <path d="
-            M6 11v5
-            c2 2.6 10 2.6 12 0v-5
-            M22 9v7
-          "/>
-          <circle cx="22" cy="18" r="1"/>
-        </svg>
-      </div>
-
-      <h3>Understand</h3>
-      <p>Explore course concepts with Omni.</p>
-
-    </div>
-
-    <!-- PLAN -->
-
-    <div class="purpose-item">
-
-      <div class="purpose-icon plan">
-        <svg
-          viewBox="0 0 24 24"
-          aria-label="Calendar"
-          role="img"
-        >
-          <rect
-            x="3"
-            y="5"
-            width="18"
-            height="16"
-            rx="2"
-          />
-          <path d="
-            M7 3v4
-            M17 3v4
-            M3 10h18
-            M8 14h3
-            M8 17h3
-            M14 14h3
-          "/>
-        </svg>
-      </div>
-
-      <h3>Plan</h3>
-      <p>Connect study goals and deadlines.</p>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- SECTION II: THE SCHOLAR'S TOOLKIT -->
-
-<section class="toolkit" id="features">
-
-  <div class="toolkit-inner">
-
-    <div class="toolkit-heading">
-
-      <p class="label">
-        II · The Scholar's Toolkit
-      </p>
-
-      <h2>One Workspace. Many Possibilities.</h2>
-
-      <p>
-        Discover how OmniScholarium brings academic
-        organization, AI assistance, and independent
-        learning together. Select a card to learn more.
-      </p>
-
-    </div>
-
-    <div class="cards">
-
-      <!-- THE LIBRARY -->
-
-      <details class="card">
-
-        <summary>
-          <span class="icon" aria-hidden="true">📚</span>
-          <h3>The Library</h3>
-          <div class="subtitle">
-            Organize your academic knowledge.
-          </div>
-          <div class="hint">LEARN MORE +</div>
-        </summary>
-
-        <div class="card-body">
-          <p>
-            Upload supported course materials,
-            create folders, and organize documents
-            by course. Keep resources accessible
-            and archive materials for later reference.
-          </p>
-
-          <a
-            class="try-link"
-            href="https://omnischolarium.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Try in OmniScholarium ↗
-          </a>
-        </div>
-
-      </details>
-
-      <!-- OMNI AI -->
-
-      <details class="card">
-
-        <summary>
-          <span class="icon" aria-hidden="true">🎓</span>
-          <h3>Omni AI</h3>
-          <div class="subtitle">
-            Ask questions. Explore ideas.
-          </div>
-          <div class="hint">LEARN MORE +</div>
-        </summary>
-
-        <div class="card-body">
-          <p>
-            Ask questions about uploaded readings
-            and notes. Omni uses relevant excerpts
-            to generate explanations and source
-            references. Review cited material to
-            verify AI responses.
-          </p>
-
-          <a
-            class="try-link"
-            href="https://omnischolarium.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Try in OmniScholarium ↗
-          </a>
-        </div>
-
-      </details>
-
-      <!-- PRACTICE ATELIER -->
-
-      <details class="card">
-
-        <summary>
-          <span class="icon" aria-hidden="true">🧠</span>
-          <h3>Practice Atelier</h3>
-          <div class="subtitle">
-            Turn knowledge into understanding.
-          </div>
-          <div class="hint">LEARN MORE +</div>
-        </summary>
-
-        <div class="card-body">
-          <p>
-            Generate quizzes, flashcards, and
-            guided practice from selected learning
-            materials. Review answers and revisit
-            important concepts.
-          </p>
-
-          <a
-            class="try-link"
-            href="https://omnischolarium.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Try in OmniScholarium ↗
-          </a>
-        </div>
-
-      </details>
-
-      <!-- ACADEMIC CALENDAR -->
-
-      <details class="card">
-
-        <summary>
-          <span class="icon" aria-hidden="true">🗓️</span>
-          <h3>Academic Calendar</h3>
-          <div class="subtitle">
-            Give every academic goal its time.
-          </div>
-          <div class="hint">LEARN MORE +</div>
-        </summary>
-
-        <div class="card-body">
-          <p>
-            Create assignments, exams, and study
-            events. Review AI-suggested deadlines
-            before saving and customize reminders.
-            Export events to other calendar services.
-          </p>
-
-          <a
-            class="try-link"
-            href="https://omnischolarium.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Try in OmniScholarium ↗
-          </a>
-        </div>
-
-      </details>
-
-      <!-- LEARNING PROGRESS -->
-
-      <details class="card">
-
-        <summary>
-          <span class="icon" aria-hidden="true">📈</span>
-          <h3>Learning Progress</h3>
-          <div class="subtitle">
-            Reflect on the learning journey.
-          </div>
-          <div class="hint">LEARN MORE +</div>
-        </summary>
-
-        <div class="card-body">
-          <p>
-            Review recorded quiz attempts, scores,
-            and study activity. Identify areas for
-            more practice and manage your study history.
-          </p>
-
-          <a
-            class="try-link"
-            href="https://omnischolarium.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Try in OmniScholarium ↗
-          </a>
-        </div>
-
-      </details>
-
-      <!-- ACADEMIC ARCHIVE -->
-
-      <details class="card">
-
-        <summary>
-          <span class="icon" aria-hidden="true">🗃️</span>
-          <h3>Academic Archive</h3>
-          <div class="subtitle">
-            Preserve the work behind the learning.
-          </div>
-          <div class="hint">LEARN MORE +</div>
-        </summary>
-
-        <div class="card-body">
-          <p>
-            Archive and restore course materials.
-            Manage completed practice records and
-            decide whether eligible quiz scores
-            remain part of course performance history.
-          </p>
-
-          <a
-            class="try-link"
-            href="https://omnischolarium.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Try in OmniScholarium ↗
-          </a>
-        </div>
-
-      </details>
-
-    </div>
-
-    <div class="toolkit-footer">
+        <span class="brand-name">OmniScholarium</span>
+      </a>
 
       <a
-        class="cta"
+        class="nav-launch"
         href="https://omnischolarium.streamlit.app/"
         target="_blank"
         rel="noopener noreferrer"
       >
-        Experience the Academic Workspace ↗
+        Launch the App ↗
       </a>
 
-    </div>
-
-  </div>
-
-</section>
-
-<!-- ======================================= -->
-<!-- STEP 6: PEER TESTING & RESULTS          -->
-<!-- ======================================= -->
-
-<style>
-  .testing {
-    background: #EAE5D9;
-    border-top: 1px solid #D4C6AA;
-    padding: 95px 26px;
-  }
-
-  .testing-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .testing-heading {
-    text-align: center;
-    max-width: 800px;
-    margin: 0 auto 58px;
-  }
-
-  .testing-heading h2 {
-    font-size: clamp(2rem, 4vw, 3rem);
-    line-height: 1.25;
-    color: #192C35;
-    margin: 16px 0 20px;
-  }
-
-  .testing-intro {
-    font: 1rem/1.9 Arial, sans-serif;
-    color: #53656A;
-  }
-
-  /* Verification strip */
-
-  .testing-proof {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    border-top: 1px solid #BCA779;
-    border-bottom: 1px solid #BCA779;
-    margin-bottom: 64px;
-  }
-
-  .testing-proof-item {
-    text-align: center;
-    padding: 29px 18px;
-  }
-
-  .testing-proof-item + .testing-proof-item {
-    border-left: 1px solid #D2C5AC;
-  }
-
-  .testing-proof-value {
-    display: block;
-    font: normal clamp(2rem, 4vw, 2.9rem) Georgia, serif;
-    color: #315760;
-    line-height: 1.2;
-    margin-bottom: 9px;
-  }
-
-  .testing-proof-label {
-    color: #657076;
-    font: 700 .76rem/1.5 Arial, sans-serif;
-    text-transform: uppercase;
-    letter-spacing: .08em;
-  }
-
-  /* Findings — editorial rows, not cards */
-
-  .testing-subheading {
-    margin: 0 0 26px;
-    font-size: 1.75rem;
-    color: #192C35;
-  }
-
-  .testing-findings {
-    border-top: 1px solid #C8B99D;
-  }
-
-  .testing-finding {
-    display: grid;
-    grid-template-columns: 200px minmax(0, 1fr);
-    gap: 28px;
-    padding: 28px 0;
-    border-bottom: 1px solid #C8B99D;
-  }
-
-  .testing-name {
-    font-size: 1.15rem;
-    color: #192C35;
-    font-weight: bold;
-  }
-
-  .testing-role {
-    display: block;
-    font: .76rem/1.6 Arial, sans-serif;
-    color: #896B3D;
-    margin-top: 6px;
-    text-transform: uppercase;
-    letter-spacing: .07em;
-  }
-
-  .testing-finding p {
-    margin: 0 0 11px;
-    color: #46595D;
-    font: .98rem/1.8 Arial, sans-serif;
-  }
-
-  .testing-finding p:last-child {
-    margin-bottom: 0;
-  }
-
-  .testing-finding strong {
-    color: #192C35;
-  }
-
-  /* Lessons and next steps */
-
-  .testing-lessons {
-    margin-top: 64px;
-    background: #192C35;
-    color: #F7F3E9;
-    padding: 42px;
-    border-top: 3px solid #B99859;
-  }
-
-  .testing-lessons h3 {
-    margin: 0 0 16px;
-    color: #F7F3E9;
-    font-size: 1.8rem;
-  }
-
-  .testing-lessons > p {
-    margin: 0 0 25px;
-    color: #D9E0DC;
-    font: .98rem/1.8 Arial, sans-serif;
-  }
-
-  .testing-next-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px 30px;
-  }
-
-  .testing-next-item {
-    border-left: 2px solid #B99859;
-    padding: 4px 0 4px 16px;
-    font: .94rem/1.7 Arial, sans-serif;
-    color: #E4E6DF;
-  }
-
-  .testing-note {
-    margin-top: 24px;
-    color: #D4C19D;
-    font: italic .87rem/1.65 Arial, sans-serif;
-  }
-
-  @media (max-width: 700px) {
-    .testing {
-      padding: 65px 20px;
-    }
-
-    .testing-finding {
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    .testing-lessons {
-      padding: 28px 22px;
-    }
-
-    .testing-next-list {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  @media (max-width: 480px) {
-    .testing-proof {
-      grid-template-columns: 1fr;
-    }
-
-    .testing-proof-item + .testing-proof-item {
-      border-left: 0;
-      border-top: 1px solid #D2C5AC;
-    }
-  }
-</style>
-
-<section class="testing" id="testing">
-
-  <div class="testing-inner">
-
-    <!-- SECTION INTRODUCTION -->
-
-    <div class="testing-heading">
-
-      <p class="label">
-        III · Peer Testing &amp; Results
-      </p>
-
-      <h2>Tested by Real Students</h2>
-
-      <p class="testing-intro">
-        A working prototype is only the beginning.
-        I invited three classmates to explore
-        OmniScholarium and provide independent feedback.
-        Their observations helped distinguish
-        functioning features from areas that still
-        needed clearer design, explanations, and testing.
-      </p>
-
-    </div>
-
-    <!-- TESTING HIGHLIGHTS -->
-
-    <div class="testing-proof">
-
-      <div class="testing-proof-item">
-        <span class="testing-proof-value">3</span>
-        <span class="testing-proof-label">
-          Independent Peer Testers
-        </span>
-      </div>
-
-      <div class="testing-proof-item">
-        <span class="testing-proof-value">60%</span>
-        <span class="testing-proof-label">
-          Calculation Verified
-        </span>
-      </div>
-
-      <div class="testing-proof-item">
-        <span class="testing-proof-value">4/4</span>
-        <span class="testing-proof-label">
-          Quiz Answers Matched Notes
-        </span>
-      </div>
-
-    </div>
-
-    <!-- PEER FEEDBACK -->
-
-    <h3 class="testing-subheading">
-      What the Testing Revealed
-    </h3>
-
-    <div class="testing-findings">
-
-      <!-- TESTER ONE -->
-
-      <article class="testing-finding">
-
-        <div>
-          <div class="testing-name">
-            Aayush Bhandari
-          </div>
-          <span class="testing-role">
-            Accuracy &amp; Function Testing
-          </span>
-        </div>
-
-        <div>
-          <p>
-            <strong>What worked:</strong>
-            Aayush confirmed that Omni correctly
-            calculated 6 out of 10 as 60%.
-            All four answers in a generated quiz
-            also matched the uploaded course notes.
-          </p>
-
-          <p>
-            <strong>What needed attention:</strong>
-            The Library displayed zero items after
-            an upload, and a 90-day reminder was
-            confusing for an assignment due in
-            five days.
-          </p>
-        </div>
-
-      </article>
-
-      <!-- TESTER TWO -->
-
-      <article class="testing-finding">
-
-        <div>
-          <div class="testing-name">
-            Landon Powell
-          </div>
-          <span class="testing-role">
-            Learning Experience
-          </span>
-        </div>
-
-        <div>
-          <p>
-            <strong>What worked:</strong>
-            Landon found the AI responses relevant
-            to the source materials and considered
-            the quiz tools useful for studying.
-          </p>
-
-          <p>
-            <strong>What could improve:</strong>
-            More precise source citations,
-            clearer upload and quiz instructions,
-            and better confirmation of selected
-            dates would make the experience
-            easier to trust and navigate.
-          </p>
-        </div>
-
-      </article>
-
-      <!-- TESTER THREE -->
-
-      <article class="testing-finding">
-
-        <div>
-          <div class="testing-name">
-            Ahna Smith
-          </div>
-          <span class="testing-role">
-            Navigation &amp; Usability
-          </span>
-        </div>
-
-        <div>
-          <p>
-            <strong>What worked:</strong>
-            Ahna praised the simple navigation
-            and clearly labeled Library, AI Chat,
-            Practice, and Calendar areas.
-          </p>
-
-          <p>
-            <strong>Testing insight:</strong>
-            Her feedback helped validate that
-            the application's main academic
-            tools were understandable to
-            a first-time visitor.
-          </p>
-        </div>
-
-      </article>
-
-    </div>
-
-    <!-- HUMAN JUDGMENT AND IMPROVEMENT PLAN -->
-
-    <div class="testing-lessons">
-
-      <h3>Feedback Into Better Design</h3>
-
-      <p>
-        Peer testing showed me that a technically
-        functional AI response does not automatically
-        create a dependable student experience.
-        Accuracy, clarity, persistence, and
-        understandable reminders all matter.
-        The next refinements are guided by
-        these real observations.
-      </p>
-
-      <div class="testing-next-list">
-
-        <div class="testing-next-item">
-          Improve Library upload visibility
-          and confirmation.
-        </div>
-
-        <div class="testing-next-item">
-          Make reminder timing and selected
-          dates easier to understand.
-        </div>
-
-        <div class="testing-next-item">
-          Strengthen source citation clarity
-          for AI-generated answers.
-        </div>
-
-        <div class="testing-next-item">
-          Add clearer instructions for uploads,
-          quizzes, and study workflows.
-        </div>
-
-      </div>
-
-      <div class="testing-note">
-        These are testing-informed improvements
-        and development priorities, not claims
-        that every issue has already been resolved.
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- END STEP 6 -->
-
-<!-- ========================================= -->
-<!-- STEP 7: THE AI DEVELOPMENT WORKFLOW       -->
-<!-- ========================================= -->
-
-<style>
-  /* SECTION IV — BEHIND THE INTELLIGENCE */
-
-  .workflow {
-    position: relative;
-    overflow: hidden;
-    background:
-      radial-gradient(
-        ellipse at 85% 10%,
-        rgba(185, 152, 89, 0.12),
-        transparent 42%
-      ),
-      linear-gradient(
-        145deg,
-        #192C35 0%,
-        #223E47 58%,
-        #192C35 100%
-      );
-    color: #F7F3E9;
-    padding: 100px 26px;
-    border-top: 3px solid #B99859;
-  }
-
-  .workflow * {
-    box-sizing: border-box;
-  }
-
-  .workflow-inner {
-    max-width: 1120px;
-    margin: 0 auto;
-  }
-
-  .workflow-heading {
-    max-width: 840px;
-    margin: 0 auto 65px;
-    text-align: center;
-  }
-
-  .workflow-label {
-    color: #D4B578;
-    font: 700 .76rem/1.5 Arial, sans-serif;
-    text-transform: uppercase;
-    letter-spacing: .18em;
-  }
-
-  .workflow-heading h2 {
-    margin: 16px 0 22px;
-    color: #F7F3E9;
-    font: normal clamp(2.2rem, 5vw, 3.5rem)/1.2 Georgia, serif;
-  }
-
-  .workflow-lead {
-    max-width: 750px;
-    margin: 0 auto;
-    color: #D8E0DC;
-    font: 1.02rem/1.9 Arial, sans-serif;
-  }
-
-  /* FEATURED STATEMENT */
-
-  .workflow-statement {
-    max-width: 850px;
-    margin: 0 auto 75px;
-    padding: 25px 35px;
-    text-align: center;
-    border-top: 1px solid #9F8556;
-    border-bottom: 1px solid #9F8556;
-  }
-
-  .workflow-statement p {
-    margin: 0;
-    color: #F4E7CB;
-    font: italic clamp(1.3rem, 2.8vw, 1.9rem)/1.6 Georgia, serif;
-  }
-
-  /* SHARED SUBHEADINGS */
-
-  .workflow-subheading {
-    margin: 0 0 13px;
-    color: #F7F3E9;
-    font: normal clamp(1.65rem, 3vw, 2.2rem)/1.35 Georgia, serif;
-  }
-
-  .workflow-section-intro {
-    max-width: 760px;
-    margin: 0 0 34px;
-    color: #C9D6D3;
-    font: .97rem/1.85 Arial, sans-serif;
-  }
-
-  /* HUMAN / HYBRID / HANDOFF */
-
-  .responsibility-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-    margin-bottom: 85px;
-  }
-
-  .responsibility-item {
-    padding: 28px 26px 30px;
-    background: rgba(248, 244, 232, .055);
-    border: 1px solid rgba(218, 199, 156, .24);
-    border-top: 3px solid;
-    border-radius: 4px;
-  }
-
-  .responsibility-item.human {
-    border-top-color: #9CB8AB;
-  }
-
-  .responsibility-item.hybrid {
-    border-top-color: #C8A1A7;
-  }
-
-  .responsibility-item.handoff {
-    border-top-color: #D6B777;
-  }
-
-  .responsibility-symbol {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-    margin-bottom: 16px;
-    border: 1px solid rgba(240, 225, 187, .35);
-    border-radius: 50%;
-    color: #E9D4A3;
-  }
-
-  .responsibility-symbol svg {
-    width: 26px;
-    height: 26px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.7;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-
-  .responsibility-item h4 {
-    margin: 0 0 7px;
-    color: #F7F3E9;
-    font: normal 1.45rem Georgia, serif;
-  }
-
-  .responsibility-tag {
-    display: block;
-    margin-bottom: 19px;
-    color: #D4B578;
-    font: 700 .72rem/1.5 Arial, sans-serif;
-    text-transform: uppercase;
-    letter-spacing: .1em;
-  }
-
-  .responsibility-item p {
-    margin: 0;
-    color: #D5DFDB;
-    font: .92rem/1.85 Arial, sans-serif;
-  }
-
-  /* WORKFLOW DIAGRAM */
-
-  .workflow-diagram-wrap {
-    margin: 0 0 85px;
-    padding: 42px 34px;
-    background: #F4F0E6;
-    border-top: 4px solid #B99859;
-    border-radius: 5px;
-    color: #192C35;
-  }
-
-  .diagram-heading {
-    text-align: center;
-    margin-bottom: 34px;
-  }
-
-  .diagram-heading h3 {
-    margin: 0 0 10px;
-    color: #192C35;
-    font: normal 1.8rem Georgia, serif;
-  }
-
-  .diagram-heading p {
-    margin: 0;
-    color: #596B70;
-    font: .95rem/1.8 Arial, sans-serif;
-  }
-
-  .workflow-nodes {
-    display: grid;
-    grid-template-columns:
-      minmax(0, 1fr) 30px
-      minmax(0, 1fr) 30px
-      minmax(0, 1fr) 30px
-      minmax(0, 1fr);
-    align-items: center;
-    gap: 8px;
-  }
-
-  .workflow-node {
-    min-width: 0;
-    min-height: 185px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 20px 13px;
-    background: #FFFCF5;
-    border: 1px solid #D7C8A9;
-    border-radius: 5px;
-  }
-
-  .workflow-node-icon {
-    font-size: 1.9rem;
-    margin-bottom: 12px;
-  }
-
-  .workflow-node h4 {
-    margin: 0 0 9px;
-    color: #192C35;
-    font: bold 1.1rem/1.35 Georgia, serif;
-  }
-
-  .workflow-node p {
-    margin: 0;
-    color: #59686B;
-    font: .8rem/1.65 Arial, sans-serif;
-  }
-
-  .workflow-arrow {
-    text-align: center;
-    color: #9A7840;
-    font: bold 1.6rem Georgia, serif;
-  }
-
-  .workflow-human-check {
-    margin-top: 26px;
-    padding: 17px 22px;
-    background: #E5E9E1;
-    border-left: 3px solid #315760;
-    color: #315760;
-    font: .92rem/1.8 Arial, sans-serif;
-  }
-
-  .workflow-human-check strong {
-    color: #192C35;
-  }
-
-  /* DEVELOPMENT TIMELINE */
-
-  .development-timeline {
-    position: relative;
-    margin: 35px 0 80px 10px;
-    padding-left: 34px;
-    border-left: 1px solid #9C8051;
-  }
-
-  .development-event {
-    position: relative;
-    padding: 0 0 34px 15px;
-  }
-
-  .development-event:last-child {
-    padding-bottom: 0;
-  }
-
-  .development-event::before {
-    content: "";
-    position: absolute;
-    left: -41px;
-    top: 8px;
-    width: 11px;
-    height: 11px;
-    border: 2px solid #D9BD82;
-    border-radius: 50%;
-    background: #223E47;
-  }
-
-  .development-event h4 {
-    margin: 0 0 9px;
-    color: #F4E6C8;
-    font: normal 1.3rem Georgia, serif;
-  }
-
-  .development-event p {
-    max-width: 860px;
-    margin: 0;
-    color: #CFDAD7;
-    font: .94rem/1.85 Arial, sans-serif;
-  }
-
-  /* HONEST AUTOMATION BOUNDARY */
-
-  .automation-boundary {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 36px;
-    padding: 35px;
-    border: 1px solid rgba(218, 199, 156, .35);
-    background: rgba(0, 0, 0, .12);
-  }
-
-  .automation-boundary h3 {
-    margin: 0 0 14px;
-    color: #F3DFC0;
-    font: normal 1.45rem Georgia, serif;
-  }
-
-  .automation-boundary p {
-    margin: 0;
-    color: #D6DFDB;
-    font: .94rem/1.85 Arial, sans-serif;
-  }
-
-  .boundary-status {
-    display: inline-block;
-    margin-bottom: 12px;
-    color: #D1B478;
-    font: 700 .7rem Arial, sans-serif;
-    text-transform: uppercase;
-    letter-spacing: .1em;
-  }
-
-  /* RESPONSIVE */
-
-  @media (max-width: 900px) {
-    .responsibility-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .workflow-nodes {
-      grid-template-columns: 1fr;
-      max-width: 500px;
-      margin: 0 auto;
-    }
-
-    .workflow-node {
-      min-height: 130px;
-    }
-
-    .workflow-arrow {
-      transform: rotate(90deg);
-      padding: 3px 0;
-    }
-  }
-
-  @media (max-width: 650px) {
-    .workflow {
-      padding: 70px 20px;
-    }
-
-    .workflow-heading {
-      margin-bottom: 40px;
-    }
-
-    .workflow-statement {
-      padding: 22px 12px;
-      margin-bottom: 55px;
-    }
-
-    .workflow-diagram-wrap {
-      padding: 30px 18px;
-    }
-
-    .automation-boundary {
-      grid-template-columns: 1fr;
-      gap: 28px;
-      padding: 25px 22px;
-    }
-
-    .development-timeline {
-      padding-left: 20px;
-    }
-
-    .development-event::before {
-      left: -27px;
-    }
-  }
-</style>
-
-<section class="workflow" id="workflow">
-
-  <div class="workflow-inner">
-
-    <!-- INTRODUCTION -->
-
-    <div class="workflow-heading">
-
-      <p class="workflow-label">
-        IV · The AI Development Workflow
-      </p>
-
-      <h2>Behind the Intelligence</h2>
-
-      <p class="workflow-lead">
-        OmniScholarium was developed through an
-        ongoing partnership between human decisions
-        and AI-assisted problem solving. AI helped
-        generate code, explain errors, and power
-        learning features, but the project's
-        direction, evaluation, and final decisions
-        remained human responsibilities.
-      </p>
-
-    </div>
-
-    <!-- CORE MESSAGE -->
-
-    <div class="workflow-statement">
-      <p>
-        "AI Made the Technology Possible.<br>
-        Human Judgment Made It Useful."
-      </p>
-    </div>
-
-    <!-- HUMAN / HYBRID / HANDOFF -->
-
-    <h3 class="workflow-subheading">
-      Who Does What?
-    </h3>
-
-    <p class="workflow-section-intro">
-      I used the Human, Hybrid, and Handoff
-      framework to recognize when I needed to
-      make decisions myself, when AI could assist
-      me, and when a bounded task could be
-      delegated to an AI system.
-    </p>
-
-    <div class="responsibility-grid">
-
-      <!-- HUMAN -->
-
-      <article class="responsibility-item human">
-
-        <div class="responsibility-symbol">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="4"/>
-            <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
-          </svg>
-        </div>
-
-        <h4>Human</h4>
-
-        <span class="responsibility-tag">
-          Vision · Judgment · Accountability
-        </span>
-
-        <p>
-          I identified the student learning
-          problem, selected the application's
-          features, shaped its academic identity,
-          evaluated peer feedback, and decided
-          which changes mattered. Students also
-          remain responsible for checking AI
-          answers and approving academic dates.
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ======================================
+         HERO
+         ====================================== -->
+
+    <section class="hero" id="home">
+      <div class="hero-inner">
+
+        <img
+          class="hero-emblem"
+          src="omnischolarium-logo.webp.png"
+          alt="OmniScholarium open-book emblem with a golden star and rising pathway"
+          width="172"
+          height="115"
+        >
+
+        <p class="hero-eyebrow">
+          The Scholar's Vision
         </p>
 
-      </article>
+        <h1>OmniScholarium</h1>
 
-      <!-- HYBRID -->
-
-      <article class="responsibility-item hybrid">
-
-        <div class="responsibility-symbol">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="7" cy="7" r="3"/>
-            <circle cx="17" cy="7" r="3"/>
-            <path d="M2 20v-2a5 5 0 0 1 10 0v2"/>
-            <path d="M12 20v-2a5 5 0 0 1 10 0v2"/>
-            <path d="M10 9h4"/>
-          </svg>
-        </div>
-
-        <h4>Hybrid</h4>
-
-        <span class="responsibility-tag">
-          Collaboration · Iteration · Review
-        </span>
-
-        <p>
-          I worked with AI assistance to write
-          and revise Python code, develop the
-          interface, troubleshoot errors, and
-          refine the user experience. Suggestions
-          were reviewed, tested, and adjusted
-          rather than accepted automatically.
-        </p>
-
-      </article>
-
-      <!-- HANDOFF -->
-
-      <article class="responsibility-item handoff">
-
-        <div class="responsibility-symbol">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="4" y="4" width="16" height="16" rx="3"/>
-            <path d="M8 12h8"/>
-            <path d="m12 8 4 4-4 4"/>
-          </svg>
-        </div>
-
-        <h4>Handoff</h4>
-
-        <span class="responsibility-tag">
-          Bounded AI Tasks · Human Review
-        </span>
-
-        <p>
-          Within the application, Gemini can
-          produce explanations, quiz questions,
-          flashcards, and suggested study
-          information from selected materials.
-          These are AI-generated outputs, not
-          final academic judgments. The student
-          reviews and uses them.
-        </p>
-
-      </article>
-
-    </div>
-
-    <!-- STUDENT / AI WORKFLOW DIAGRAM -->
-
-    <div class="workflow-diagram-wrap">
-
-      <div class="diagram-heading">
-
-        <h3>How a Learning Request Flows</h3>
-
-        <p>
-          A simplified view of the
-          source-grounded AI study experience.
-        </p>
-
-      </div>
-
-      <div class="workflow-nodes">
-
-        <!-- NODE 1 -->
-
-        <div class="workflow-node">
-          <div class="workflow-node-icon"
-               aria-hidden="true">📖</div>
-
-          <h4>Student</h4>
-
-          <p>
-            Selects study materials
-            and asks a question.
-          </p>
-        </div>
-
-        <div class="workflow-arrow"
-             aria-hidden="true">→</div>
-
-        <!-- NODE 2 -->
-
-        <div class="workflow-node">
-          <div class="workflow-node-icon"
-               aria-hidden="true">📚</div>
-
-          <h4>OmniScholarium</h4>
-
-          <p>
-            Retrieves relevant
-            course excerpts.
-          </p>
-        </div>
-
-        <div class="workflow-arrow"
-             aria-hidden="true">→</div>
-
-        <!-- NODE 3 -->
-
-        <div class="workflow-node">
-          <div class="workflow-node-icon"
-               aria-hidden="true">✦</div>
-
-          <h4>Gemini AI</h4>
-
-          <p>
-            Generates an explanation
-            using provided context.
-          </p>
-        </div>
-
-        <div class="workflow-arrow"
-             aria-hidden="true">→</div>
-
-        <!-- NODE 4 -->
-
-        <div class="workflow-node">
-          <div class="workflow-node-icon"
-               aria-hidden="true">✓</div>
-
-          <h4>Human Review</h4>
-
-          <p>
-            Student checks the
-            answer and source material.
-          </p>
-        </div>
-
-      </div>
-
-      <div class="workflow-human-check">
-
-        <strong>Human-in-the-loop:</strong>
-        OmniScholarium supports understanding,
-        but students remain responsible for
-        checking important information,
-        interpreting results, and making
-        their own academic decisions.
-
-      </div>
-
-    </div>
-
-    <!-- DEVELOPMENT PROCESS -->
-
-    <h3 class="workflow-subheading">
-      From Concept to Working Prototype
-    </h3>
-
-    <p class="workflow-section-intro">
-      Building the application required more
-      than writing prompts. It involved designing,
-      implementing, testing, troubleshooting,
-      and revising the system.
-    </p>
-
-    <div class="development-timeline">
-
-      <div class="development-event">
-
-        <h4>Defining the Vision</h4>
-
-        <p>
-          I began with the challenge of
-          fragmented academic tools and
-          envisioned a single workspace for
-          organizing course materials,
-          studying with AI, and managing deadlines.
-        </p>
-
-      </div>
-
-      <div class="development-event">
-
-        <h4>Building with Python and AI</h4>
-
-        <p>
-          I developed the prototype with
-          Python and Streamlit, integrated
-          Gemini for AI-assisted learning,
-          and used Supabase for account
-          and application data functionality.
-          AI assistance supported code
-          development, but implementation
-          required my review and testing.
-        </p>
-
-      </div>
-
-      <div class="development-event">
-
-        <h4>Troubleshooting and Refinement</h4>
-
-        <p>
-          The development process included
-          Gemini server errors, Supabase
-          authentication issues, and Python
-          syntax errors. I investigated these
-          problems, revised the implementation,
-          and tested the application rather
-          than assuming generated solutions
-          would work immediately.
-        </p>
-
-      </div>
-
-      <div class="development-event">
-
-        <h4>Testing with Real Students</h4>
-
-        <p>
-          Three classmates explored the
-          prototype. Their feedback confirmed
-          useful capabilities while revealing
-          opportunities to improve upload
-          visibility, reminder clarity,
-          source references, and instructions.
-        </p>
-
-      </div>
-
-      <div class="development-event">
-
-        <h4>Evaluating the Next Iteration</h4>
-
-        <p>
-          I used the feedback to identify
-          development priorities and
-          distinguish what the current
-          prototype accomplishes from what
-          still needs additional work.
-        </p>
-
-      </div>
-
-    </div>
-
-    <!-- CURRENT VS FUTURE AI AUTOMATION -->
-
-    <div class="automation-boundary">
-
-      <div>
-
-        <span class="boundary-status">
-          Current Prototype
-        </span>
-
-        <h3>AI Assistance Today</h3>
-
-        <p>
-          Gemini supports selected learning
-          tasks such as answering questions,
-          creating practice materials, and
-          suggesting study-related information.
-          Users initiate these interactions
-          and review the results.
-        </p>
-
-      </div>
-
-      <div>
-
-        <span class="boundary-status">
-          Future Possibility
-        </span>
-
-        <h3>More Connected Workflows</h3>
-
-        <p>
-          Future versions could include
-          dedicated agents for calendar
-          synchronization, notifications,
-          and coordinated study planning.
-          These are proposed directions,
-          not existing autonomous
-          capabilities of the prototype.
-        </p>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- END STEP 7 -->
-
-<!-- ========================================= -->
-<!-- STEP 8: REFLECTION & FUTURE VISION         -->
-<!-- PROFESSIONAL WEBSITE FOOTER               -->
-<!-- ========================================= -->
-
-<style>
-  /* SECTION V — REFLECTION & FUTURE VISION */
-
-  .vision {
-    background: #F1ECE1;
-    border-top: 1px solid #D8CCB6;
-    padding: 100px 26px;
-    color: #192C35;
-  }
-
-  .vision-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .vision-heading {
-    max-width: 800px;
-    margin: 0 auto 65px;
-    text-align: center;
-  }
-
-  .vision-label {
-    color: #84662F;
-    font: 700 .76rem/1.5 Arial, sans-serif;
-    letter-spacing: .18em;
-    text-transform: uppercase;
-  }
-
-  .vision-heading h2 {
-    margin: 16px 0 20px;
-    color: #192C35;
-    font: normal clamp(2.2rem, 4.5vw, 3.3rem)/1.2 Georgia, serif;
-  }
-
-  .vision-heading p:last-child {
-    margin: 0 auto;
-    color: #53666A;
-    font: 1rem/1.85 Arial, sans-serif;
-  }
-
-  /* PERSONAL REFLECTION */
-
-  .vision-reflection {
-    display: grid;
-    grid-template-columns: minmax(220px, .75fr) minmax(0, 1.5fr);
-    gap: 60px;
-    padding: 0 0 65px;
-    border-bottom: 1px solid #CCBFA5;
-  }
-
-  .vision-side-label {
-    display: block;
-    margin-bottom: 15px;
-    color: #8A6B38;
-    font: 700 .75rem Arial, sans-serif;
-    text-transform: uppercase;
-    letter-spacing: .13em;
-  }
-
-  .vision-reflection h3,
-  .vision-future h3 {
-    margin: 0 0 18px;
-    color: #192C35;
-    font: normal clamp(1.7rem, 3vw, 2.3rem)/1.3 Georgia, serif;
-  }
-
-  .vision-reflection-text p {
-    margin: 0 0 19px;
-    color: #45585C;
-    font: .98rem/1.9 Arial, sans-serif;
-  }
-
-  .vision-reflection-text p:last-child {
-    margin-bottom: 0;
-  }
-
-  /* FEATURED LESSON */
-
-  .vision-lesson {
-    margin: 62px auto;
-    max-width: 900px;
-    padding: 28px 45px;
-    border-left: 3px solid #B99859;
-    border-right: 3px solid #B99859;
-    text-align: center;
-  }
-
-  .vision-lesson blockquote {
-    margin: 0;
-    color: #315760;
-    font: italic clamp(1.3rem, 2.8vw, 1.9rem)/1.6 Georgia, serif;
-  }
-
-  /* FUTURE ROADMAP */
-
-  .vision-future {
-    padding-top: 55px;
-    border-top: 1px solid #CCBFA5;
-  }
-
-  .vision-future > p {
-    max-width: 780px;
-    margin: 0 0 35px;
-    color: #53666A;
-    font: .98rem/1.85 Arial, sans-serif;
-  }
-
-  .vision-roadmap {
-    border-top: 1px solid #C8B99D;
-  }
-
-  .vision-roadmap-item {
-    display: grid;
-    grid-template-columns: 190px minmax(0, 1fr);
-    gap: 35px;
-    padding: 25px 0;
-    border-bottom: 1px solid #C8B99D;
-  }
-
-  .vision-roadmap-item h4 {
-    margin: 0;
-    color: #315760;
-    font: normal 1.2rem/1.45 Georgia, serif;
-  }
-
-  .vision-roadmap-item p {
-    margin: 0;
-    color: #45585C;
-    font: .95rem/1.8 Arial, sans-serif;
-  }
-
-  /* PROJECT ORIGINS */
-
-  .vision-origins {
-    margin-top: 65px;
-    padding: 27px 32px;
-    background: #E7E0D2;
-    border-left: 3px solid #B99859;
-  }
-
-  .vision-origins h3 {
-    margin: 0 0 10px;
-    color: #192C35;
-    font: normal 1.25rem Georgia, serif;
-  }
-
-  .vision-origins p {
-    margin: 0;
-    color: #53666A;
-    font: .92rem/1.8 Arial, sans-serif;
-  }
-
-  /* FINAL CTA */
-
-  .vision-cta {
-    margin-top: 70px;
-    padding: 60px 30px;
-    text-align: center;
-    background:
-      radial-gradient(
-        circle at top right,
-        rgba(185, 152, 89, .18),
-        transparent 50%
-      ),
-      #192C35;
-    border-top: 3px solid #B99859;
-  }
-
-  .vision-cta h3 {
-    margin: 0 0 15px;
-    color: #F7F3E9;
-    font: normal clamp(1.8rem, 3.5vw, 2.7rem)/1.3 Georgia, serif;
-  }
-
-  .vision-cta p {
-    max-width: 600px;
-    margin: 0 auto 28px;
-    color: #D7DFDC;
-    font: .98rem/1.8 Arial, sans-serif;
-  }
-
-  .vision-launch {
-    display: inline-block;
-    padding: 15px 26px;
-    background: #B99859;
-    color: #192C35;
-    border-radius: 5px;
-    text-decoration: none;
-    font: 700 .94rem Arial, sans-serif;
-  }
-
-  .vision-launch:hover,
-  .vision-launch:focus-visible {
-    background: #DEC38A;
-  }
-
-  /* PROFESSIONAL FOOTER */
-
-  .site-footer {
-    background: #15262E;
-    color: #D5DED9;
-    border-top: 1px solid #9A7B45;
-    padding: 48px 26px 28px;
-    font-family: Arial, sans-serif;
-    text-align: left;
-  }
-
-  .site-footer-inner {
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .site-footer-main {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 35px;
-    padding-bottom: 32px;
-    border-bottom: 1px solid rgba(213, 222, 217, .18);
-  }
-
-  .site-footer-brand {
-    margin: 0 0 8px;
-    color: #F7F3E9;
-    font: normal 1.55rem Georgia, serif;
-  }
-
-  .site-footer-brand span {
-    color: #B99859;
-  }
-
-  .site-footer-tagline {
-    margin: 0 0 10px;
-    color: #D6C19A;
-    font: italic 1rem Georgia, serif;
-  }
-
-  .site-footer-description {
-    max-width: 410px;
-    margin: 0;
-    color: #AFC0BF;
-    font: .86rem/1.75 Arial, sans-serif;
-  }
-
-  .site-footer-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px 25px;
-    padding-top: 10px;
-  }
-
-  .site-footer-links a {
-    color: #E9E4D7;
-    text-decoration: none;
-    font: .86rem Arial, sans-serif;
-  }
-
-  .site-footer-links a:hover,
-  .site-footer-links a:focus-visible {
-    color: #D4B578;
-    text-decoration: underline;
-  }
-
-  .site-footer-bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    padding-top: 23px;
-    color: #A9BAB8;
-    font: .8rem/1.7 Arial, sans-serif;
-  }
-
-  .site-footer-bottom p {
-    margin: 0;
-  }
-
-  .site-footer-bottom a {
-    color: #D6C19A;
-    text-decoration: none;
-  }
-
-  /* MOBILE */
-
-  @media (max-width: 750px) {
-    .vision {
-      padding: 65px 20px;
-    }
-
-    .vision-reflection {
-      grid-template-columns: 1fr;
-      gap: 15px;
-    }
-
-    .vision-roadmap-item {
-      grid-template-columns: 1fr;
-      gap: 9px;
-    }
-
-    .vision-lesson {
-      padding: 23px 15px;
-    }
-
-    .vision-cta {
-      padding: 45px 22px;
-    }
-
-    .site-footer-main,
-    .site-footer-bottom {
-      flex-direction: column;
-      align-items: flex-start;
-    }
-  }
-</style>
-
-<section class="vision" id="vision">
-
-  <div class="vision-inner">
-
-    <!-- SECTION INTRODUCTION -->
-
-    <div class="vision-heading">
-
-      <p class="vision-label">
-        V · Reflection &amp; Future Vision
-      </p>
-
-      <h2>Beyond the Prototype</h2>
-
-      <p>
-        Building OmniScholarium taught me that
-        meaningful technology requires more than
-        functional code. It requires thoughtful
-        design, real testing, accountability,
-        and a willingness to improve.
-      </p>
-
-    </div>
-
-    <!-- PERSONAL DEVELOPMENT REFLECTION -->
-
-    <div class="vision-reflection">
-
-      <div>
-
-        <span class="vision-side-label">
-          Lessons from Development
-        </span>
-
-        <h3>
-          What Building
-          OmniScholarium
-          Taught Me
-        </h3>
-
-      </div>
-
-      <div class="vision-reflection-text">
-
-        <p>
-          When I began this project, I wanted
-          to create something that could help
-          students manage the many responsibilities
-          that come with academic life. That vision
-          grew into a working application combining
-          course materials, AI-assisted explanations,
-          practice tools, planning, and progress tracking.
-        </p>
-
-        <p>
-          One of my biggest lessons was learning
-          that AI-generated code is not the same
-          as a finished solution. During development,
-          I encountered Python errors, authentication
-          challenges, and problems with AI service
-          responses. Resolving them required
-          investigation, testing, and repeated
-          adjustments.
-        </p>
-
-        <p>
-          Peer testing changed how I evaluated
-          the project. I could see that an accurate
-          calculation or useful AI explanation
-          was only part of the experience.
-          Students also needed clear instructions,
-          understandable reminders, and confidence
-          that their learning materials were
-          available when expected.
-        </p>
-
-        <p>
-          The process helped me grow more
-          comfortable with iterative development:
-          identifying a problem, building an
-          initial solution, testing it with
-          others, and using the results to
-          guide the next improvement.
-        </p>
-
-      </div>
-
-    </div>
-
-    <!-- CENTRAL TAKEAWAY -->
-
-    <div class="vision-lesson">
-
-      <blockquote>
-        AI Made the Technology Possible.
-        Human Judgment Made It Useful.
-      </blockquote>
-
-    </div>
-
-    <!-- FUTURE VISION -->
-
-    <div class="vision-future">
-
-      <span class="vision-side-label">
-        The Road Ahead
-      </span>
-
-      <h3>Where OmniScholarium Could Go Next</h3>
-
-      <p>
-        The current prototype demonstrates the
-        core academic workspace. My future
-        priorities focus on making its existing
-        features more dependable before adding
-        new automation. The ideas below are
-        development goals, not completed features.
-      </p>
-
-      <div class="vision-roadmap">
-
-        <div class="vision-roadmap-item">
-
-          <h4>More Reliable Organization</h4>
-
-          <p>
-            Improve upload confirmations,
-            Library visibility, and document
-            management so students can clearly
-            understand where their materials
-            are stored and how to access them.
-          </p>
-
-        </div>
-
-        <div class="vision-roadmap-item">
-
-          <h4>Clearer AI Transparency</h4>
-
-          <p>
-            Refine source references and the
-            presentation of supporting excerpts,
-            making it easier to compare
-            AI-generated explanations with
-            original course materials.
-          </p>
-
-        </div>
-
-        <div class="vision-roadmap-item">
-
-          <h4>Smarter Study Planning</h4>
-
-          <p>
-            Improve reminder wording,
-            date confirmation, and scheduling
-            controls. Explore future calendar
-            synchronization and notifications,
-            with students retaining approval
-            over important actions.
-          </p>
-
-        </div>
-
-        <div class="vision-roadmap-item">
-
-          <h4>A More Accessible Experience</h4>
-
-          <p>
-            Continue refining instructions,
-            navigation, responsive layouts,
-            and overall usability through
-            additional student feedback.
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-    <!-- EDUCATIONAL ORIGINS -->
-
-    <div class="vision-origins">
-
-      <h3>Project Origins</h3>
-
-      <p>
-        OmniScholarium began as a final project
-        for the AI For Everyone course. The
-        experience strengthened my understanding
-        of responsible AI use, human-in-the-loop
-        workflows, iterative development,
-        and the importance of evaluating
-        AI outputs rather than accepting
-        them without review. It also gave
-        me an opportunity to turn those
-        lessons into a working software prototype
-        that I can continue developing beyond
-        the course.
-      </p>
-
-    </div>
-
-    <!-- FINAL INVITATION -->
-
-    <div class="vision-cta">
-
-      <h3>Experience OmniScholarium</h3>
-
-      <p>
-        Explore a student-built academic
-        companion designed to bring
-        learning, organization, and
-        AI assistance together.
-      </p>
-
-      <a
-        class="vision-launch"
-        href="https://omnischolarium.streamlit.app/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Launch the Application ↗
-      </a>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- END STEP 8 -->
-
-</main>
-
-<!-- ========================================= -->
-<!-- PROFESSIONAL SITE FOOTER                  -->
-<!-- ========================================= -->
-
-<footer class="site-footer">
-
-  <div class="site-footer-inner">
-
-    <div class="site-footer-main">
-
-      <div>
-
-        <h2 class="site-footer-brand">
-          <span aria-hidden="true">✦</span>
-          OmniScholarium
-        </h2>
-
-        <p class="site-footer-tagline">
+        <p class="hero-tagline">
           Where Knowledge Meets Possibility
         </p>
 
-        <p class="site-footer-description">
-          A student-built academic technology
-          prototype exploring the intersection
-          of AI, learning, and human-centered design.
+        <div class="hero-divider" aria-hidden="true"></div>
+
+        <h2 class="hero-headline">
+          Study Smarter.<br>
+          Learn Differently.
+        </h2>
+
+        <p class="hero-description">
+          An intelligent academic workspace reimagining
+          how students organize, understand, and explore
+          in the age of AI.
         </p>
 
-      </div>
-
-      <nav
-        class="site-footer-links"
-        aria-label="Footer navigation"
-      >
-
-        <a href="#about">
-          About
-        </a>
-
-        <a href="#features">
-          Features
-        </a>
-
-        <a href="#testing">
-          Testing
-        </a>
-
-        <a href="#workflow">
-          Development
-        </a>
-
-        <a href="#vision">
-          Vision
-        </a>
-
         <a
+          class="btn"
           href="https://omnischolarium.streamlit.app/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Launch App ↗
+          Explore OmniScholarium ↗
         </a>
 
-      </nav>
+      </div>
+    </section>
+
+    <!-- ======================================
+         SECTION I — THE PURPOSE
+         ====================================== -->
+
+    <section class="purpose" id="about">
+      <div class="container">
+
+        <p class="section-label">
+          I · The Purpose
+        </p>
+
+        <h2 class="section-heading">
+          A Better Way to Study
+        </h2>
+
+        <p class="section-intro">
+          Students often juggle academic materials, deadlines,
+          assignments, and study preparation across disconnected
+          platforms. OmniScholarium was created to bring those
+          responsibilities together through thoughtful AI-assisted
+          learning, while keeping students in control of their
+          academic experience.
+        </p>
+
+        <div class="purpose-path">
+
+          <div class="purpose-item">
+            <div class="purpose-icon organize-icon">
+              <svg viewBox="0 0 24 24" role="img"
+                   aria-label="Open book">
+                <path d="M12 6.5C9.4 4.9 6.8 4.5 3 5v13c3.9-.5 6.5-.1 9 1.5"/>
+                <path d="M12 6.5c2.6-1.6 5.2-2 9-1.5v13c-3.9-.5-6.5-.1-9 1.5"/>
+                <path d="M12 6.5v13"/>
+              </svg>
+            </div>
+            <h3>Organize</h3>
+            <p>Bring academic resources together.</p>
+          </div>
+
+          <div class="purpose-item">
+            <div class="purpose-icon understand-icon">
+              <svg viewBox="0 0 24 24" role="img"
+                   aria-label="Graduation cap">
+                <path d="M2 9 12 4l10 5-10 5L2 9Z"/>
+                <path d="M6 11v5c2 2.6 10 2.6 12 0v-5"/>
+                <path d="M22 9v7"/>
+                <circle cx="22" cy="18" r="1"/>
+              </svg>
+            </div>
+            <h3>Understand</h3>
+            <p>Explore course concepts with Omni.</p>
+          </div>
+
+          <div class="purpose-item">
+            <div class="purpose-icon plan-icon">
+              <svg viewBox="0 0 24 24" role="img"
+                   aria-label="Calendar">
+                <rect x="3" y="5" width="18" height="16" rx="2"/>
+                <path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h3M14 14h3"/>
+              </svg>
+            </div>
+            <h3>Plan</h3>
+            <p>Connect study goals and deadlines.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================
+         SECTION II — THE SCHOLAR'S TOOLKIT
+         ====================================== -->
+
+    <section class="toolkit" id="features">
+      <div class="container">
+
+        <div class="toolkit-heading">
+          <p class="section-label">
+            II · The Scholar's Toolkit
+          </p>
+
+          <h2 class="section-heading">
+            One Workspace. Many Possibilities.
+          </h2>
+
+          <p class="section-intro">
+            Discover how OmniScholarium brings academic
+            organization, AI assistance, and independent
+            learning together. Select a card to learn more.
+          </p>
+        </div>
+
+        <div class="toolkit-grid">
+
+          <details class="toolkit-card">
+            <summary>
+              <span class="toolkit-icon" aria-hidden="true">📚</span>
+              <h3>The Library</h3>
+              <div class="toolkit-subtitle">
+                Organize your academic knowledge.
+              </div>
+              <div class="toolkit-hint">LEARN MORE +</div>
+            </summary>
+
+            <div class="toolkit-details">
+              <p>
+                Upload supported course materials, create
+                folders, and organize documents by course.
+                Keep resources accessible and archive
+                materials for later reference.
+              </p>
+              <a class="try-link"
+                 href="https://omnischolarium.streamlit.app/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Try in OmniScholarium ↗
+              </a>
+            </div>
+          </details>
+
+          <details class="toolkit-card">
+            <summary>
+              <span class="toolkit-icon" aria-hidden="true">🎓</span>
+              <h3>Omni AI</h3>
+              <div class="toolkit-subtitle">
+                Ask questions. Explore ideas.
+              </div>
+              <div class="toolkit-hint">LEARN MORE +</div>
+            </summary>
+
+            <div class="toolkit-details">
+              <p>
+                Ask questions about uploaded readings
+                and notes. Omni uses relevant document
+                excerpts to generate explanations and
+                supporting source references.
+              </p>
+              <p>
+                Students should review the source
+                material to verify AI responses.
+              </p>
+              <a class="try-link"
+                 href="https://omnischolarium.streamlit.app/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Try in OmniScholarium ↗
+              </a>
+            </div>
+          </details>
+
+          <details class="toolkit-card">
+            <summary>
+              <span class="toolkit-icon" aria-hidden="true">🧠</span>
+              <h3>Practice Atelier</h3>
+              <div class="toolkit-subtitle">
+                Turn knowledge into understanding.
+              </div>
+              <div class="toolkit-hint">LEARN MORE +</div>
+            </summary>
+
+            <div class="toolkit-details">
+              <p>
+                Generate quizzes, flashcards, and guided
+                practice from selected learning materials.
+                Review answers, practice retrieval, and
+                revisit important concepts.
+              </p>
+              <a class="try-link"
+                 href="https://omnischolarium.streamlit.app/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Try in OmniScholarium ↗
+              </a>
+            </div>
+          </details>
+
+          <details class="toolkit-card">
+            <summary>
+              <span class="toolkit-icon" aria-hidden="true">🗓️</span>
+              <h3>Academic Calendar</h3>
+              <div class="toolkit-subtitle">
+                Give every academic goal its time.
+              </div>
+              <div class="toolkit-hint">LEARN MORE +</div>
+            </summary>
+
+            <div class="toolkit-details">
+              <p>
+                Create assignments, exams, and study events.
+                Review AI-suggested deadlines before saving
+                them and customize reminder settings.
+              </p>
+              <p>
+                Calendar export is available for importing
+                events into other calendar services.
+              </p>
+              <a class="try-link"
+                 href="https://omnischolarium.streamlit.app/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Try in OmniScholarium ↗
+              </a>
+            </div>
+          </details>
+
+          <details class="toolkit-card">
+            <summary>
+              <span class="toolkit-icon" aria-hidden="true">📈</span>
+              <h3>Learning Progress</h3>
+              <div class="toolkit-subtitle">
+                Reflect on the learning journey.
+              </div>
+              <div class="toolkit-hint">LEARN MORE +</div>
+            </summary>
+
+            <div class="toolkit-details">
+              <p>
+                Review recorded quiz attempts, scores,
+                and study activity. Identify areas that
+                may benefit from additional practice while
+                keeping control of study history.
+              </p>
+              <a class="try-link"
+                 href="https://omnischolarium.streamlit.app/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Try in OmniScholarium ↗
+              </a>
+            </div>
+          </details>
+
+          <details class="toolkit-card">
+            <summary>
+              <span class="toolkit-icon" aria-hidden="true">🗃️</span>
+              <h3>Academic Archive</h3>
+              <div class="toolkit-subtitle">
+                Preserve the work behind the learning.
+              </div>
+              <div class="toolkit-hint">LEARN MORE +</div>
+            </summary>
+
+            <div class="toolkit-details">
+              <p>
+                Archive and restore course materials.
+                Manage completed practice records and
+                select whether eligible quiz scores
+                remain part of course performance history.
+              </p>
+              <a class="try-link"
+                 href="https://omnischolarium.streamlit.app/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Try in OmniScholarium ↗
+              </a>
+            </div>
+          </details>
+
+        </div>
+
+        <div class="toolkit-footer">
+          <a class="btn"
+             href="https://omnischolarium.streamlit.app/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Experience the Academic Workspace ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================
+         SECTION III — PEER TESTING
+         ====================================== -->
+
+    <section class="testing" id="testing">
+      <div class="container">
+
+        <div class="testing-heading">
+          <p class="section-label">
+            III · Peer Testing &amp; Results
+          </p>
+
+          <h2 class="section-heading">
+            Tested by Real Students
+          </h2>
+
+          <p class="section-intro">
+            A working prototype is only the beginning.
+            I invited three classmates to explore
+            OmniScholarium and provide independent feedback.
+            Their observations helped distinguish
+            functioning features from areas that still
+            needed clearer design, explanations, and testing.
+          </p>
+        </div>
+
+        <div class="testing-proof">
+
+          <div class="testing-proof-item">
+            <span class="proof-value">3</span>
+            <span class="proof-label">
+              Independent Peer Testers
+            </span>
+          </div>
+
+          <div class="testing-proof-item">
+            <span class="proof-value">60%</span>
+            <span class="proof-label">
+              Calculation Verified
+            </span>
+          </div>
+
+          <div class="testing-proof-item">
+            <span class="proof-value">4/4</span>
+            <span class="proof-label">
+              Quiz Answers Matched Notes
+            </span>
+          </div>
+
+        </div>
+
+        <h3 class="testing-subheading">
+          What the Testing Revealed
+        </h3>
+
+        <div class="testing-findings">
+
+          <article class="testing-finding">
+            <div>
+              <div class="testing-name">Aayush Bhandari</div>
+              <span class="testing-role">
+                Accuracy &amp; Function Testing
+              </span>
+            </div>
+
+            <div>
+              <p>
+                <strong>What worked:</strong>
+                Aayush confirmed that Omni correctly
+                calculated 6 out of 10 as 60%.
+                All four answers in a generated quiz
+                also matched the uploaded course notes.
+              </p>
+
+              <p>
+                <strong>What needed attention:</strong>
+                The Library displayed zero items after
+                an upload, and a 90-day reminder was
+                confusing for an assignment due in
+                five days.
+              </p>
+            </div>
+          </article>
+
+          <article class="testing-finding">
+            <div>
+              <div class="testing-name">Landon Powell</div>
+              <span class="testing-role">
+                Learning Experience
+              </span>
+            </div>
+
+            <div>
+              <p>
+                <strong>What worked:</strong>
+                Landon found the AI responses relevant
+                to the source materials and considered
+                the quiz tools useful for studying.
+              </p>
+
+              <p>
+                <strong>What could improve:</strong>
+                More precise source citations,
+                clearer upload and quiz instructions,
+                and better confirmation of selected
+                dates would make the experience easier
+                to trust and navigate.
+              </p>
+            </div>
+          </article>
+
+          <article class="testing-finding">
+            <div>
+              <div class="testing-name">Ahna Smith</div>
+              <span class="testing-role">
+                Navigation &amp; Usability
+              </span>
+            </div>
+
+            <div>
+              <p>
+                <strong>What worked:</strong>
+                Ahna praised the simple navigation
+                and clearly labeled Library, AI Chat,
+                Practice, and Calendar areas.
+              </p>
+
+              <p>
+                <strong>Testing insight:</strong>
+                Her feedback helped validate that
+                the application's main academic tools
+                were understandable to a first-time visitor.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="testing-lessons">
+          <h3>Feedback Into Better Design</h3>
+
+          <p>
+            Peer testing showed me that a technically
+            functional AI response does not automatically
+            create a dependable student experience.
+            Accuracy, clarity, persistence, and
+            understandable reminders all matter.
+            The next refinements are guided by
+            these real observations.
+          </p>
+
+          <div class="testing-next-list">
+            <div class="testing-next-item">
+              Improve Library upload visibility
+              and confirmation.
+            </div>
+            <div class="testing-next-item">
+              Make reminder timing and selected
+              dates easier to understand.
+            </div>
+            <div class="testing-next-item">
+              Strengthen source citation clarity
+              for AI-generated answers.
+            </div>
+            <div class="testing-next-item">
+              Add clearer instructions for uploads,
+              quizzes, and study workflows.
+            </div>
+          </div>
+
+          <div class="testing-note">
+            These are testing-informed improvements
+            and development priorities, not claims
+            that every issue has already been resolved.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================
+         SECTION IV — DEVELOPMENT WORKFLOW
+         ====================================== -->
+
+    <section class="workflow" id="workflow">
+      <div class="container">
+
+        <div class="workflow-heading">
+          <p class="section-label">
+            IV · The AI Development Workflow
+          </p>
+
+          <h2 class="section-heading">
+            Behind the Intelligence
+          </h2>
+
+          <p class="section-intro">
+            OmniScholarium was developed through an
+            ongoing partnership between human decisions
+            and AI-assisted problem solving.
+            AI helped generate code, explain errors,
+            and power learning features, but the
+            project's direction, evaluation, and final
+            decisions remained human responsibilities.
+          </p>
+        </div>
+
+        <h3 class="workflow-subheading">
+          Who Does What?
+        </h3>
+
+        <p class="workflow-description">
+          I used the Human, Hybrid, and Handoff framework
+          to recognize when I needed to make decisions
+          myself, when AI could assist me, and when a
+          bounded task could be delegated to an AI system.
+        </p>
+
+        <div class="responsibility-grid">
+
+          <article class="responsibility-item human">
+            <span class="responsibility-symbol" aria-hidden="true">◈</span>
+            <h4>Human</h4>
+            <span class="responsibility-tag">
+              Vision · Judgment · Accountability
+            </span>
+
+            <p>
+              I identified the student learning problem,
+              selected the application's features, shaped
+              its academic identity, evaluated peer feedback,
+              and decided which changes mattered.
+              Students also remain responsible for
+              checking AI answers and approving
+              academic dates.
+            </p>
+          </article>
+
+          <article class="responsibility-item hybrid">
+            <span class="responsibility-symbol" aria-hidden="true">✧</span>
+            <h4>Hybrid</h4>
+            <span class="responsibility-tag">
+              Collaboration · Iteration · Review
+            </span>
+
+            <p>
+              I worked with AI assistance to write
+              and revise Python code, develop the
+              interface, troubleshoot errors, and
+              refine the user experience.
+              Suggestions were reviewed, tested,
+              and adjusted rather than accepted
+              automatically.
+            </p>
+          </article>
+
+          <article class="responsibility-item handoff">
+            <span class="responsibility-symbol" aria-hidden="true">✦</span>
+            <h4>Handoff</h4>
+            <span class="responsibility-tag">
+              Bounded AI Tasks · Human Review
+            </span>
+
+            <p>
+              Within the application, Gemini can produce
+              explanations, quiz questions, flashcards,
+              and suggested study information from
+              selected materials. These are AI-generated
+              outputs, not final academic judgments.
+              The student reviews and uses them.
+            </p>
+          </article>
+
+        </div>
+
+        <!-- WORKFLOW DIAGRAM -->
+
+        <div class="workflow-diagram">
+
+          <div class="diagram-heading">
+            <h3>How a Learning Request Flows</h3>
+            <p>
+              A simplified view of the source-grounded
+              AI study experience.
+            </p>
+          </div>
+
+          <div class="workflow-nodes">
+
+            <div class="workflow-node">
+              <div class="workflow-node-icon" aria-hidden="true">📖</div>
+              <h4>Student</h4>
+              <p>
+                Selects study materials
+                and asks a question.
+              </p>
+            </div>
+
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+
+            <div class="workflow-node">
+              <div class="workflow-node-icon" aria-hidden="true">📚</div>
+              <h4>OmniScholarium</h4>
+              <p>
+                Retrieves relevant
+                course excerpts.
+              </p>
+            </div>
+
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+
+            <div class="workflow-node">
+              <div class="workflow-node-icon" aria-hidden="true">✦</div>
+              <h4>Gemini AI</h4>
+              <p>
+                Generates an explanation
+                using provided context.
+              </p>
+            </div>
+
+            <div class="workflow-arrow" aria-hidden="true">→</div>
+
+            <div class="workflow-node">
+              <div class="workflow-node-icon" aria-hidden="true">✓</div>
+              <h4>Human Review</h4>
+              <p>
+                Student checks the answer
+                and source material.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="workflow-human-check">
+            <strong>Human-in-the-loop:</strong>
+            OmniScholarium supports understanding,
+            but students remain responsible for
+            checking important information,
+            interpreting results, and making
+            their own academic decisions.
+          </div>
+
+        </div>
+
+        <!-- DEVELOPMENT TIMELINE -->
+
+        <h3 class="workflow-subheading">
+          From Concept to Working Prototype
+        </h3>
+
+        <p class="workflow-description">
+          Building the application required more than
+          writing prompts. It involved designing,
+          implementing, testing, troubleshooting,
+          and revising the system.
+        </p>
+
+        <div class="development-timeline">
+
+          <div class="development-event">
+            <h4>Defining the Vision</h4>
+            <p>
+              I began with the challenge of fragmented
+              academic tools and envisioned a single
+              workspace for organizing course materials,
+              studying with AI, and managing deadlines.
+            </p>
+          </div>
+
+          <div class="development-event">
+            <h4>Building with Python and AI</h4>
+            <p>
+              I developed the prototype with Python
+              and Streamlit, integrated Gemini for
+              AI-assisted learning, and used Supabase
+              for account and application data
+              functionality. AI assistance supported
+              code development, but implementation
+              required my review and testing.
+            </p>
+          </div>
+
+          <div class="development-event">
+            <h4>Troubleshooting and Refinement</h4>
+            <p>
+              Development included Gemini server errors,
+              Supabase authentication issues, and
+              Python syntax errors. I investigated
+              these problems, revised the implementation,
+              and tested the application rather than
+              assuming generated solutions would
+              work immediately.
+            </p>
+          </div>
+
+          <div class="development-event">
+            <h4>Testing with Real Students</h4>
+            <p>
+              Three classmates explored the prototype.
+              Their feedback confirmed useful capabilities
+              while revealing opportunities to improve
+              upload visibility, reminder clarity,
+              source references, and instructions.
+            </p>
+          </div>
+
+          <div class="development-event">
+            <h4>Evaluating the Next Iteration</h4>
+            <p>
+              I used feedback to identify development
+              priorities and distinguish what the
+              current prototype accomplishes from
+              what still needs additional work.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- PRESENT VS FUTURE -->
+
+        <div class="automation-boundary">
+
+          <div>
+            <span class="boundary-status">
+              Current Prototype
+            </span>
+
+            <h3>AI Assistance Today</h3>
+
+            <p>
+              Gemini supports selected learning tasks
+              such as answering questions, creating
+              practice materials, and suggesting
+              study-related information. Users initiate
+              these interactions and review the results.
+            </p>
+          </div>
+
+          <div>
+            <span class="boundary-status">
+              Future Possibility
+            </span>
+
+            <h3>More Connected Workflows</h3>
+
+            <p>
+              Future versions could include dedicated
+              agents for calendar synchronization,
+              notifications, and coordinated study
+              planning. These are proposed directions,
+              not existing autonomous capabilities
+              of the prototype.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================
+         SECTION V — REFLECTION & FUTURE VISION
+         ====================================== -->
+
+    <section class="vision" id="vision">
+      <div class="container">
+
+        <div class="vision-heading">
+          <p class="section-label">
+            V · Reflection &amp; Future Vision
+          </p>
+
+          <h2 class="section-heading">
+            Beyond the Prototype
+          </h2>
+
+          <p class="section-intro">
+            Building OmniScholarium taught me that
+            meaningful technology requires more than
+            functional code. It requires thoughtful
+            design, real testing, accountability,
+            and a willingness to improve.
+          </p>
+        </div>
+
+        <div class="vision-reflection">
+
+          <div>
+            <span class="vision-side-label">
+              Lessons from Development
+            </span>
+
+            <h3>
+              What Building OmniScholarium Taught Me
+            </h3>
+          </div>
+
+          <div class="vision-reflection-text">
+
+            <p>
+              When I began this project, I wanted to
+              create something that could help students
+              manage the many responsibilities that come
+              with academic life. That vision grew into
+              a working application combining course
+              materials, AI-assisted explanations,
+              practice tools, planning, and progress
+              tracking.
+            </p>
+
+            <p>
+              One of my biggest lessons was learning
+              that AI-generated code is not the same
+              as a finished solution. During development,
+              I encountered Python errors, authentication
+              challenges, and problems with AI service
+              responses. Resolving them required
+              investigation, testing, and repeated
+              adjustments.
+            </p>
+
+            <p>
+              Peer testing changed how I evaluated
+              the project. I could see that an accurate
+              calculation or useful AI explanation
+              was only part of the experience.
+              Students also needed clear instructions,
+              understandable reminders, and confidence
+              that their learning materials were available
+              when expected.
+            </p>
+
+            <p>
+              The process helped me grow more comfortable
+              with iterative development: identifying
+              a problem, building an initial solution,
+              testing it with others, and using the
+              results to guide the next improvement.
+            </p>
+
+          </div>
+        </div>
+
+        <div class="vision-statement">
+          A New Way to Study.<br>
+          A New Way to Discover.
+        </div>
+
+        <!-- FUTURE DEVELOPMENT -->
+
+        <div class="vision-future">
+
+          <span class="vision-side-label">
+            The Road Ahead
+          </span>
+
+          <h3>
+            Where OmniScholarium Could Go Next
+          </h3>
+
+          <p>
+            The current prototype demonstrates the
+            core academic workspace. My future priorities
+            focus on making its existing features more
+            dependable before adding new automation.
+            The ideas below are development goals,
+            not completed features.
+          </p>
+
+          <div class="vision-roadmap">
+
+            <div class="vision-roadmap-item">
+              <h4>More Reliable Organization</h4>
+              <p>
+                Improve upload confirmations, Library
+                visibility, and document management
+                so students can clearly understand
+                where their materials are stored
+                and how to access them.
+              </p>
+            </div>
+
+            <div class="vision-roadmap-item">
+              <h4>Clearer AI Transparency</h4>
+              <p>
+                Refine source references and the
+                presentation of supporting excerpts,
+                making it easier to compare AI-generated
+                explanations with original course
+                materials.
+              </p>
+            </div>
+
+            <div class="vision-roadmap-item">
+              <h4>Smarter Study Planning</h4>
+              <p>
+                Improve reminder wording, date
+                confirmation, and scheduling controls.
+                Explore future calendar synchronization
+                and notifications, with students
+                retaining approval over important actions.
+              </p>
+            </div>
+
+            <div class="vision-roadmap-item">
+              <h4>A More Accessible Experience</h4>
+              <p>
+                Continue refining instructions,
+                navigation, responsive layouts,
+                and overall usability through
+                additional student feedback.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- PROJECT ORIGINS -->
+
+        <div class="vision-origins">
+
+          <h3>Project Origins</h3>
+
+          <p>
+            OmniScholarium began as a final project
+            for the AI For Everyone course.
+            The experience strengthened my understanding
+            of responsible AI use, human-in-the-loop
+            workflows, iterative development,
+            and the importance of evaluating AI outputs
+            rather than accepting them without review.
+            It also gave me an opportunity to turn
+            those lessons into a working software
+            prototype that I can continue developing
+            beyond the course.
+          </p>
+
+        </div>
+
+        <!-- FINAL CALL TO ACTION -->
+
+        <div class="vision-cta">
+
+          <h3>Experience OmniScholarium</h3>
+
+          <p>
+            Explore a student-built academic companion
+            designed to bring learning, organization,
+            and AI assistance together.
+          </p>
+
+          <a
+            class="btn"
+            href="https://omnischolarium.streamlit.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Launch the Application ↗
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       PROFESSIONAL FOOTER
+       ======================================== -->
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+
+      <div class="footer-main">
+
+        <div>
+
+          <div class="footer-brand-row">
+
+            <img
+              class="footer-logo"
+              src="omnischolarium-icon.webp.png"
+              alt=""
+              width="56"
+              height="56"
+            >
+
+            <h2 class="footer-brand">
+              OmniScholarium
+            </h2>
+
+          </div>
+
+          <p class="footer-tagline">
+            Where Knowledge Meets Possibility
+          </p>
+
+          <p class="footer-description">
+            An AI-powered academic companion exploring
+            a more connected, thoughtful, and intelligent
+            approach to learning.
+          </p>
+
+        </div>
+
+        <nav class="footer-links"
+             aria-label="Footer navigation">
+
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#testing">Testing</a>
+          <a href="#workflow">Development</a>
+          <a href="#vision">Vision</a>
+
+          <a
+            href="https://omnischolarium.streamlit.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Launch App ↗
+          </a>
+
+        </nav>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © 2026 OmniScholarium.
+          Designed with curiosity, human judgment,
+          and intelligent technology.
+        </p>
+
+        <p>
+          Study Smarter. Learn Differently.
+        </p>
+      </div>
 
     </div>
-
-    <div class="site-footer-bottom">
-
-      <p>
-        © 2026 OmniScholarium.
-        Built through human creativity
-        and AI collaboration.
-      </p>
-
-      <p>
-        <a
-          href="https://github.com/avengrey/OmniScholarium-Showcase"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          View Showcase Repository ↗
-        </a>
-      </p>
-
-    </div>
-
-  </div>
-
-</footer>
+  </footer>
 
 </body>
 </html>
-
