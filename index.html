@@ -1235,6 +1235,29 @@
   object-fit: contain;
   border-radius: 0;
 }
+ /* Expandable card label behavior */
+
+.toolkit-card[open] .toolkit-hint {
+  font-size: 0;
+}
+
+.toolkit-card[open] .toolkit-hint::after {
+  content: "SHOW LESS −";
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.toolkit-card:not([open]) .toolkit-hint {
+  font-size: 0;
+}
+
+.toolkit-card:not([open]) .toolkit-hint::after {
+  content: "LEARN MORE +";
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
   </style>
 </head>
 
@@ -2139,9 +2162,9 @@
         </div>
 
         <div class="vision-statement">
-          A New Way to Study.<br>
-          A New Way to Discover.
-        </div>
+  Study Smarter.<br>
+  Learn Differently.
+</div>
 
         <!-- FUTURE DEVELOPMENT -->
 
