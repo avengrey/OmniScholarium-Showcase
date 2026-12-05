@@ -1212,6 +1212,29 @@
         transform: none;
       }
     }
+/* Step 9 — Logo refinement */
+
+.hero-emblem {
+  width: clamp(150px, 20vw, 205px);
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.purpose-brand-emblem {
+  display: block;
+  width: 112px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 24px;
+}
+
+.brand-logo,
+.footer-logo {
+  object-fit: contain;
+  border-radius: 0;
+}
   </style>
 </head>
 
@@ -1257,12 +1280,10 @@
       <div class="hero-inner">
 
         <img
-          class="hero-emblem"
-          src="omnischolarium-logo.webp.png"
-          alt="OmniScholarium open-book emblem with a golden star and rising pathway"
-          width="172"
-          height="115"
-        >
+  class="hero-emblem"
+  src="omnischolarium-logo-white-outline.webp.png"
+  alt="OmniScholarium open-book emblem with a golden star"
+>
 
         <p class="hero-eyebrow">
           The Scholar's Vision
@@ -1305,7 +1326,11 @@
 
     <section class="purpose" id="about">
       <div class="container">
-
+<img
+  class="purpose-brand-emblem"
+  src="omnischolarium-logo-black-outline.webp.png"
+  alt="OmniScholarium emblem"
+>
         <p class="section-label">
           I · The Purpose
         </p>
